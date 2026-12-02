@@ -2,8 +2,8 @@
 <kanjidic2>
     <header>
         <file_version>4</file_version>
-        <database_version>2026-305</database_version>
-        <date_of_creation>2026-11-01</date_of_creation>
+        <database_version>2026-336</database_version>
+        <date_of_creation>2026-12-02</date_of_creation>
     </header>
     <character>
         <id>1</id>
@@ -183231,6 +183231,7 @@
         </misc>
         <misc2>
             <groups>Jōyō S</groups>
+            <groups>JLPT 3</groups>
             <used>true</used>
             <strokePaths>M24.63,14.5c2.51,1.37,6.49,5.62,7.12,7.75</strokePaths>
             <strokePaths>M10.87,33.08c0.63,0.23,3.04,0.27,3.67,0.23c7.8-0.42,20.97-3.17,26.64-3.37c1.05-0.04,2.64,0.11,3.16,0.23</strokePaths>
@@ -258210,10 +258211,10 @@
                 <meaning m_lang="en">razor clam</meaning>
                 <meaning m_lang="en">flathead</meaning>
                 <meaning m_lang="en">(kokuji)</meaning>
-                <meaning m_lang="pl">głowacz</meaning>
+                <meaning m_lang="pl">sumik</meaning>
                 <meaning m_lang="pl">skorpena</meaning>
-                <meaning m_lang="pl">okładniczka</meaning>
-                <meaning m_lang="pl">płaskogłowi</meaning>
+                <meaning m_lang="pl">płaskogłów (ryba)</meaning>
+                <meaning m_lang="pl">okładzinka (rodzaj małża)</meaning>
                 <meaning m_lang="pl">(kokuji)</meaning>
             </rmgroup>
         </reading_meaning>
@@ -518630,7 +518631,7 @@
                 <meaning m_lang="pl">odłóg</meaning>
                 <meaning m_lang="pl">ugór</meaning>
                 <meaning m_lang="pl">nieużytek</meaning>
-                <meaning m_lang="pl">pole leżące obłogiem</meaning>
+                <meaning m_lang="pl">pole leżące odłogiem</meaning>
             </rmgroup>
         </reading_meaning>
     </character>

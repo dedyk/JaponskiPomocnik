@@ -2049,6 +2049,19 @@
             <gloss xml:lang="pol">a więc</gloss>
             <gloss xml:lang="pol">więc</gloss>
         </sense>
+        <sense>
+            <pos>adverb (fukushi)</pos>
+            <xref type="see" seq="2257930" xk="いざ鎌倉">いざ鎌倉</xref>
+            <s_inf xml:lang="eng">when actually facing or undertaking something</s_inf>
+            <s_inf xml:lang="pol">kiedy faktycznie stawiamy czemuś czoła lub podejmujemy się czegoś</s_inf>
+            <gloss xml:lang="eng">when it comes to</gloss>
+            <gloss xml:lang="eng">when actually</gloss>
+            <gloss xml:lang="eng">when the time comes</gloss>
+            <gloss xml:lang="pol">kiedy już</gloss>
+            <gloss xml:lang="pol">kiedy już przyjdzie</gloss>
+            <gloss xml:lang="pol">kiedy nadejdzie czas</gloss>
+            <gloss xml:lang="pol">gdy nadejdzie odpowiedni moment</gloss>
+        </sense>
         <misc>
             <oldPolishJapaneseDictionary>
                 <entries id="91606" dictionaryEntryTypeList="WORD_ADVERB,WORD_INTERJECTION" kana="いざ" romaji="iza" uniqueKey="-/いざ/1"/>
@@ -6853,7 +6866,6 @@
         <sense>
             <pos>noun (common) (futsuumeishi)</pos>
             <misc>polite (teineigo) language</misc>
-            <s_inf xml:lang="pol">grzecznościowo</s_inf>
             <gloss xml:lang="eng">clothing</gloss>
             <gloss xml:lang="pol">odzież</gloss>
             <gloss xml:lang="pol">ubranie</gloss>
@@ -8120,6 +8132,14 @@
             <gloss xml:lang="eng">tea ceremony</gloss>
             <gloss xml:lang="pol">ceremonia parzenia herbaty</gloss>
             <gloss xml:lang="pol">ceremonia herbaciana</gloss>
+        </sense>
+        <sense>
+            <pos>noun (common) (futsuumeishi)</pos>
+            <pos>noun or participle which takes the aux. verb suru</pos>
+            <pos>intransitive verb</pos>
+            <s_inf xml:lang="pol">zwłaszcza w kawiarni</s_inf>
+            <gloss xml:lang="eng">having tea or coffee (esp. at a café)</gloss>
+            <gloss xml:lang="pol">picie herbaty lub kawy</gloss>
         </sense>
         <misc>
             <oldPolishJapaneseDictionary>
@@ -12509,6 +12529,14 @@
             <gloss xml:lang="pol">ekstremalny</gloss>
             <gloss xml:lang="pol">niezwykle silny</gloss>
         </sense>
+        <sense>
+            <pos>adjective (keiyoushi)</pos>
+            <misc>colloquial</misc>
+            <gloss xml:lang="eng">unrealistic</gloss>
+            <gloss xml:lang="eng">not really feasible</gloss>
+            <gloss xml:lang="pol">nierealistyczny</gloss>
+            <gloss xml:lang="pol">raczej niewykonalny</gloss>
+        </sense>
         <misc>
             <oldPolishJapaneseDictionary>
                 <entries id="28515" dictionaryEntryTypeList="WORD_ADJECTIVE_I" kana="きつい" romaji="kitsui" uniqueKey="-/きつい/1"/>
@@ -15259,6 +15287,17 @@
             <gloss xml:lang="pol">chociaż</gloss>
             <gloss xml:lang="pol">mimo że</gloss>
         </sense>
+        <sense>
+            <pos>particle</pos>
+            <misc>colloquial</misc>
+            <s_inf xml:lang="eng">sentence-final; softens a statement or invites a reply</s_inf>
+            <s_inf xml:lang="pol">umieszczone na końcu zdania; łagodzi ton wypowiedzi lub zachęca do odpowiedzi</s_inf>
+            <gloss xml:lang="eng">... though</gloss>
+            <gloss xml:lang="eng">... but</gloss>
+            <gloss xml:lang="pol">... chociaż</gloss>
+            <gloss xml:lang="pol">... aczkolwiek</gloss>
+            <gloss xml:lang="pol">... ale</gloss>
+        </sense>
         <misc>
             <oldPolishJapaneseDictionary>
                 <entries id="857" dictionaryEntryTypeList="WORD_CONJUNCTION,WORD_PARTICULE" kana="けど" romaji="kedo" uniqueKey="-/けど/1"/>
@@ -17269,6 +17308,7 @@
             <pos>expressions (phrases, clauses, etc.)</pos>
             <gloss xml:lang="eng">the same as this</gloss>
             <gloss xml:lang="pol">taki sam jak to</gloss>
+            <gloss xml:lang="pol">tak samo jak to</gloss>
         </sense>
         <misc>
             <oldPolishJapaneseDictionary>
@@ -18109,6 +18149,13 @@
             <gloss xml:lang="pol">kubeł na śmieci</gloss>
             <gloss xml:lang="pol">pojemnik na śmieci</gloss>
             <gloss xml:lang="pol">śmietnik</gloss>
+        </sense>
+        <sense>
+            <pos>noun (common) (futsuumeishi)</pos>
+            <field>computing</field>
+            <gloss xml:lang="eng">recycle bin</gloss>
+            <gloss xml:lang="eng">trash</gloss>
+            <gloss xml:lang="pol">kosz na śmieci</gloss>
         </sense>
         <misc>
             <oldPolishJapaneseDictionary>
@@ -21198,18 +21245,18 @@
     <entry>
         <ent_seq>1005900</ent_seq>
         <r_ele>
-            <reb kana_type="HIRAGANA" romaji="jaa">じゃあ</reb>
-            <re_pri>ichi1</re_pri>
-        </r_ele>
-        <r_ele>
             <reb kana_type="HIRAGANA" romaji="ja">じゃ</reb>
             <re_pri>spec1</re_pri>
         </r_ele>
+        <r_ele>
+            <reb kana_type="HIRAGANA" romaji="jaa">じゃあ</reb>
+            <re_pri>ichi1</re_pri>
+        </r_ele>
+        <info xml:lang="eng" inf_type="note">from では</info>
+        <info xml:lang="pol" inf_type="note">od では, połączenie partykuł de i wa</info>
         <sense>
             <pos>conjunction</pos>
             <xref type="see" seq="1008450" sno="1" xr="では">では[1]</xref>
-            <s_inf xml:lang="eng">from では</s_inf>
-            <s_inf xml:lang="pol">od では, połączenie partykuł de i wa</s_inf>
             <gloss xml:lang="eng">then</gloss>
             <gloss xml:lang="eng">well</gloss>
             <gloss xml:lang="eng">so</gloss>
@@ -21218,18 +21265,25 @@
             <gloss xml:lang="pol">wówczas</gloss>
             <gloss xml:lang="pol">więc</gloss>
         </sense>
+        <sense>
+            <pos>interjection (kandoushi)</pos>
+            <xref type="see" seq="1008450" sno="2" xr="では">では[2]</xref>
+            <misc>colloquial</misc>
+            <s_inf xml:lang="eng">when parting</s_inf>
+            <s_inf xml:lang="pol">przy rozstaniu</s_inf>
+            <gloss xml:lang="eng">bye then</gloss>
+            <gloss xml:lang="eng">see you</gloss>
+            <gloss xml:lang="pol">to na razie</gloss>
+            <gloss xml:lang="pol">do zobaczenia</gloss>
+        </sense>
         <misc>
             <oldPolishJapaneseDictionary>
-                <entries id="170" dictionaryEntryTypeList="WORD_CONJUNCTION" kana="じゃあ" romaji="jaa" uniqueKey="-/じゃあ/1"/>
-                <entries id="36839" dictionaryEntryTypeList="WORD_CONJUNCTION" kana="じゃ" romaji="ja" uniqueKey="-/じゃ/1"/>
+                <entries id="36839" dictionaryEntryTypeList="WORD_CONJUNCTION,WORD_INTERJECTION" kana="じゃ" romaji="ja" uniqueKey="-/じゃ/1"/>
+                <entries id="170" dictionaryEntryTypeList="WORD_CONJUNCTION,WORD_INTERJECTION" kana="じゃあ" romaji="jaa" uniqueKey="-/じゃあ/1"/>
                 <attributeList type="COMMON_WORD"/>
                 <attributeList type="PRIORITY" value="3"/>
-                <groupsList>GENKI_1_2</groupsList>
                 <groupsList>OTHER</groupsList>
-                <exampleSentenceGroupIdsList>142</exampleSentenceGroupIdsList>
-                <exampleSentenceGroupIdsList>47013</exampleSentenceGroupIdsList>
-                <exampleSentenceGroupIdsList>53035</exampleSentenceGroupIdsList>
-                <exampleSentenceGroupIdsList>698033</exampleSentenceGroupIdsList>
+                <groupsList>GENKI_1_2</groupsList>
                 <exampleSentenceGroupIdsList>30085</exampleSentenceGroupIdsList>
                 <exampleSentenceGroupIdsList>31383</exampleSentenceGroupIdsList>
                 <exampleSentenceGroupIdsList>36099</exampleSentenceGroupIdsList>
@@ -21237,6 +21291,10 @@
                 <exampleSentenceGroupIdsList>400191</exampleSentenceGroupIdsList>
                 <exampleSentenceGroupIdsList>437412</exampleSentenceGroupIdsList>
                 <exampleSentenceGroupIdsList>56112</exampleSentenceGroupIdsList>
+                <exampleSentenceGroupIdsList>142</exampleSentenceGroupIdsList>
+                <exampleSentenceGroupIdsList>47013</exampleSentenceGroupIdsList>
+                <exampleSentenceGroupIdsList>53035</exampleSentenceGroupIdsList>
+                <exampleSentenceGroupIdsList>698033</exampleSentenceGroupIdsList>
             </oldPolishJapaneseDictionary>
         </misc>
     </entry>
@@ -22805,7 +22863,7 @@
             <gloss xml:lang="eng">straightforwardly</gloss>
             <gloss xml:lang="eng">openly</gloss>
             <gloss xml:lang="eng">directly</gloss>
-            <gloss xml:lang="eng">unhesitantingly</gloss>
+            <gloss xml:lang="eng">unhesitatingly</gloss>
             <gloss xml:lang="eng">without reserve</gloss>
             <gloss xml:lang="eng">outspokenly</gloss>
             <gloss xml:lang="pol">(mówić) otwarcie</gloss>
@@ -24865,6 +24923,7 @@
         </r_ele>
         <r_ele>
             <reb kana_type="HIRAGANA" romaji="sono ta">そのた</reb>
+            <re_restr>その他</re_restr>
         </r_ele>
         <sense>
             <pos>expressions (phrases, clauses, etc.)</pos>
@@ -24908,13 +24967,9 @@
                 <entries id="17758" dictionaryEntryTypeList="WORD_EXPRESSION,WORD_NOUN,WORD_ADJECTIVE_NO,WORD_ADVERB" kanji="その他" kana="そのほか" romaji="sono hoka" uniqueKey="その他/そのほか/1"/>
                 <entries id="1822" dictionaryEntryTypeList="WORD_EXPRESSION,WORD_NOUN,WORD_ADJECTIVE_NO,WORD_ADVERB" kanji="その他" kana="そのた" romaji="sono ta" uniqueKey="その他/そのた/1"/>
                 <entries id="27159" dictionaryEntryTypeList="WORD_EXPRESSION,WORD_NOUN,WORD_ADJECTIVE_NO,WORD_ADVERB" kanji="その外" kana="そのほか" romaji="sono hoka" uniqueKey="その外/そのほか/1"/>
-                <entries id="27160" dictionaryEntryTypeList="WORD_EXPRESSION,WORD_NOUN,WORD_ADJECTIVE_NO,WORD_ADVERB" kanji="その外" kana="そのた" romaji="sono ta" uniqueKey="その外/そのた/1"/>
                 <entries id="27161" dictionaryEntryTypeList="WORD_EXPRESSION,WORD_NOUN,WORD_ADJECTIVE_NO,WORD_ADVERB" kanji="其の他" kana="そのほか" romaji="sono hoka" uniqueKey="其の他/そのほか/1"/>
-                <entries id="27162" dictionaryEntryTypeList="WORD_EXPRESSION,WORD_NOUN,WORD_ADJECTIVE_NO,WORD_ADVERB" kanji="其の他" kana="そのた" romaji="sono ta" uniqueKey="其の他/そのた/1"/>
                 <entries id="200082" dictionaryEntryTypeList="WORD_EXPRESSION,WORD_NOUN,WORD_ADJECTIVE_NO,WORD_ADVERB" kanji="其の外" kana="そのほか" romaji="sono hoka" uniqueKey="其の外/そのほか/1"/>
-                <entries id="200083" dictionaryEntryTypeList="WORD_EXPRESSION,WORD_NOUN,WORD_ADJECTIVE_NO,WORD_ADVERB" kanji="其の外" kana="そのた" romaji="sono ta" uniqueKey="其の外/そのた/1"/>
                 <entries id="276475" dictionaryEntryTypeList="WORD_EXPRESSION,WORD_NOUN,WORD_ADJECTIVE_NO,WORD_ADVERB" kanji="其他" kana="そのほか" romaji="sono hoka" uniqueKey="其他/そのほか/1"/>
-                <entries id="278119" dictionaryEntryTypeList="WORD_EXPRESSION,WORD_NOUN,WORD_ADJECTIVE_NO,WORD_ADVERB" kanji="其他" kana="そのた" romaji="sono ta" uniqueKey="其他/そのた/1"/>
                 <attributeList type="COMMON_WORD"/>
                 <attributeList type="PRIORITY" value="102"/>
                 <groupsList>OTHER</groupsList>
@@ -25446,8 +25501,12 @@
         </r_ele>
         <sense>
             <pos>adverb (fukushi)</pos>
+            <pos>noun (common) (futsuumeishi)</pos>
             <xref type="see" seq="2138450" sno="1" xk="形" xr="なり">形(なり)[1]</xref>
+            <xref type="see" seq="2862450" sno="1" xr="それなりに">それなりに[1]</xref>
             <misc>word usually written using kana alone</misc>
+            <s_inf xml:lang="eng">oft. as ～に</s_inf>
+            <s_inf xml:lang="pol">często jako ～に</s_inf>
             <gloss xml:lang="eng">in itself</gloss>
             <gloss xml:lang="eng">as it is</gloss>
             <gloss xml:lang="eng">in its own way</gloss>
@@ -25458,16 +25517,27 @@
         </sense>
         <sense>
             <pos>adverb (fukushi)</pos>
+            <pos>noun (common) (futsuumeishi)</pos>
+            <pos>nouns which may take the genitive case particle 'no'</pos>
+            <xref type="see" seq="2862450" sno="2" xr="それなりに">それなりに[2]</xref>
             <misc>word usually written using kana alone</misc>
+            <s_inf xml:lang="eng">oft. as ～に</s_inf>
+            <s_inf xml:lang="pol">często jako ～に</s_inf>
+            <gloss xml:lang="eng">reasonably</gloss>
+            <gloss xml:lang="eng">adequately</gloss>
+            <gloss xml:lang="eng">within its limitations</gloss>
             <gloss xml:lang="eng">within its capacity</gloss>
-            <gloss xml:lang="eng">within limitations</gloss>
+            <gloss xml:lang="eng">respectably</gloss>
+            <gloss xml:lang="pol">w miarę</gloss>
+            <gloss xml:lang="pol">odpowiednio</gloss>
+            <gloss xml:lang="pol">stosownie</gloss>
             <gloss xml:lang="pol">w limitach</gloss>
             <gloss xml:lang="pol">w ramach ograniczeń</gloss>
-            <gloss xml:lang="pol">w ramach swoich możliwości</gloss>
+            <gloss xml:lang="pol">w ramach możliwości</gloss>
         </sense>
         <misc>
             <oldPolishJapaneseDictionary>
-                <entries id="73743" dictionaryEntryTypeList="WORD_ADVERB" kanji="其れなり" kana="それなり" romaji="sorenari" uniqueKey="其れなり/それなり/1"/>
+                <entries id="73743" dictionaryEntryTypeList="WORD_ADVERB,WORD_NOUN,WORD_ADJECTIVE_NO" kanji="其れなり" kana="それなり" romaji="sorenari" uniqueKey="其れなり/それなり/1"/>
                 <attributeList type="PRIORITY" value="255"/>
                 <groupsList>OTHER</groupsList>
             </oldPolishJapaneseDictionary>
@@ -26471,6 +26541,8 @@
             <gloss xml:lang="pol">z tego powodu</gloss>
             <gloss xml:lang="pol">na tej podstawie</gloss>
             <gloss xml:lang="pol">w konsekwencji</gloss>
+            <gloss xml:lang="pol">przecież</gloss>
+            <gloss xml:lang="pol">bo w końcu</gloss>
         </sense>
         <sense>
             <pos>expressions (phrases, clauses, etc.)</pos>
@@ -26824,8 +26896,13 @@
         <sense>
             <pos>conjunction</pos>
             <xref type="see" seq="2089020" xr="だ">だ</xref>
-            <gloss xml:lang="eng">if it's the case</gloss>
+            <misc>colloquial</misc>
+            <gloss xml:lang="eng">then</gloss>
+            <gloss xml:lang="eng">in that case</gloss>
+            <gloss xml:lang="eng">if so</gloss>
             <gloss xml:lang="pol">w takim przypadku</gloss>
+            <gloss xml:lang="pol">w takim razie</gloss>
+            <gloss xml:lang="pol">jeśli tak</gloss>
         </sense>
         <misc>
             <oldPolishJapaneseDictionary>
@@ -27277,7 +27354,6 @@
             <pos>noun (common) (futsuumeishi)</pos>
             <field>martial arts</field>
             <misc>word usually written using kana alone</misc>
-            <s_inf xml:lang="pol">w sztukach walki</s_inf>
             <gloss xml:lang="eng">weight-chain-pole weapon</gloss>
             <gloss xml:lang="eng">flail</gloss>
             <gloss xml:lang="pol">broń z łańcuchem</gloss>
@@ -28477,7 +28553,10 @@
             <gloss xml:lang="eng">darting about (e.g. a small animal)</gloss>
             <gloss xml:lang="eng">scampering about</gloss>
             <gloss xml:lang="eng">moving rapidly</gloss>
+            <gloss xml:lang="pol">biegając tu i z powrotem (np. małe zwierzę)</gloss>
+            <gloss xml:lang="pol">kręcenie się w kółko</gloss>
             <gloss xml:lang="pol">poruszanie się szybko</gloss>
+            <gloss xml:lang="pol">przemykanie</gloss>
         </sense>
         <misc>
             <oldPolishJapaneseDictionary>
@@ -31953,8 +32032,10 @@
             <pos>expressions (phrases, clauses, etc.)</pos>
             <misc>word usually written using kana alone</misc>
             <gloss xml:lang="eng">speaking of ...</gloss>
-            <gloss xml:lang="pol">mówienie o ...</gloss>
-            <gloss xml:lang="pol">wspominanie o ...</gloss>
+            <gloss xml:lang="eng">come to think of ...</gloss>
+            <gloss xml:lang="pol">jeśli już o tym mówisz...</gloss>
+            <gloss xml:lang="pol">skoro już o tym mowa...</gloss>
+            <gloss xml:lang="pol">jak tak sobie pomyśleć...</gloss>
         </sense>
         <sense>
             <pos>expressions (phrases, clauses, etc.)</pos>
@@ -31965,6 +32046,16 @@
             <gloss xml:lang="pol">gdy chodzi o ...</gloss>
             <gloss xml:lang="pol">co do ...</gloss>
             <gloss xml:lang="pol">gdyby powiedzieć ...</gloss>
+        </sense>
+        <sense>
+            <pos>expressions (phrases, clauses, etc.)</pos>
+            <misc>word usually written using kana alone</misc>
+            <s_inf xml:lang="eng">as Ａと言えばＡ</s_inf>
+            <s_inf xml:lang="pol">jako Ａと言えばＡ</s_inf>
+            <gloss xml:lang="eng">if you say ..., I suppose it is ...</gloss>
+            <gloss xml:lang="eng">it is certainly ..., but</gloss>
+            <gloss xml:lang="pol">jeśli powiesz ..., to chyba jest …</gloss>
+            <gloss xml:lang="pol">to na pewno jest ..., ale</gloss>
         </sense>
         <misc>
             <oldPolishJapaneseDictionary>
@@ -32550,6 +32641,14 @@
             <gloss xml:lang="pol">cześć</gloss>
             <gloss xml:lang="pol">do widzenia</gloss>
             <gloss xml:lang="pol">pa</gloss>
+        </sense>
+        <sense>
+            <pos>adverb (fukushi)</pos>
+            <xref type="see" seq="1009020" sno="1" xr="どうやら">どうやら[1]</xref>
+            <gloss xml:lang="eng">apparently</gloss>
+            <gloss xml:lang="eng">it seems (that)</gloss>
+            <gloss xml:lang="pol">najwyraźniej</gloss>
+            <gloss xml:lang="pol">wydaje się, że</gloss>
         </sense>
         <misc>
             <oldPolishJapaneseDictionary>
@@ -36444,6 +36543,7 @@
         </sense>
         <sense>
             <pos>noun or participle which takes the aux. verb suru</pos>
+            <misc>onomatopoeic or mimetic word</misc>
             <gloss xml:lang="eng">to be clear</gloss>
             <gloss xml:lang="eng">to be definite</gloss>
             <gloss xml:lang="eng">to be certain</gloss>
@@ -36456,6 +36556,14 @@
             <gloss xml:lang="pol">być dokładny</gloss>
             <gloss xml:lang="pol">stać się jasnym</gloss>
             <gloss xml:lang="pol">wyjaśnić</gloss>
+        </sense>
+        <sense>
+            <pos>noun or participle which takes the aux. verb suru</pos>
+            <misc>onomatopoeic or mimetic word</misc>
+            <gloss xml:lang="eng">to feel clear-headed</gloss>
+            <gloss xml:lang="eng">to feel refreshed</gloss>
+            <gloss xml:lang="pol">czuć się wypoczętym</gloss>
+            <gloss xml:lang="pol">czuć się odświeżonym</gloss>
         </sense>
         <misc>
             <oldPolishJapaneseDictionary>
@@ -38226,6 +38334,7 @@
             <gloss xml:lang="eng">bobbing</gloss>
             <gloss xml:lang="pol">chwiejne kroki</gloss>
             <gloss xml:lang="pol">niepewne kroki</gloss>
+            <gloss xml:lang="pol">kołysanie się</gloss>
         </sense>
         <misc>
             <oldPolishJapaneseDictionary>
@@ -38627,20 +38736,45 @@
     <entry>
         <ent_seq>1010740</ent_seq>
         <r_ele>
+            <reb kana_type="KATAKANA" romaji="bishi bishi">ビシビシ</reb>
+        </r_ele>
+        <r_ele>
             <reb kana_type="HIRAGANA" romaji="bishi bishi">びしびし</reb>
         </r_ele>
         <sense>
             <pos>adverb (fukushi)</pos>
+            <pos>adverb taking the 'to' particle</pos>
             <misc>onomatopoeic or mimetic word</misc>
-            <gloss xml:lang="eng">stickily</gloss>
+            <gloss xml:lang="eng">rigorously (carrying out)</gloss>
             <gloss xml:lang="eng">relentlessly</gloss>
+            <gloss xml:lang="eng">strictly</gloss>
+            <gloss xml:lang="eng">stickily</gloss>
+            <gloss xml:lang="eng">by all means</gloss>
+            <gloss xml:lang="pol">rygorystycznie (działąnie)</gloss>
             <gloss xml:lang="pol">nieubłaganie</gloss>
             <gloss xml:lang="pol">nieustępliwie</gloss>
+            <gloss xml:lang="pol">nieustannie</gloss>
             <gloss xml:lang="pol">zawzięcie</gloss>
+            <gloss xml:lang="pol">uparcie</gloss>
+            <gloss xml:lang="pol">za wszelką cenę</gloss>
+        </sense>
+        <sense>
+            <pos>adverb (fukushi)</pos>
+            <pos>adverb taking the 'to' particle</pos>
+            <misc>onomatopoeic or mimetic word</misc>
+            <gloss xml:lang="eng">with repeated sharp blows</gloss>
+            <gloss xml:lang="eng">whack after whack</gloss>
+            <gloss xml:lang="eng">with crack after crack (of a whip)</gloss>
+            <gloss xml:lang="eng">hard and repeatedly (striking)</gloss>
+            <gloss xml:lang="pol">powtarzającymi się ostrymi uderzeniami</gloss>
+            <gloss xml:lang="pol">uderzenie za uderzeniem</gloss>
+            <gloss xml:lang="pol">trzask za trzaskiem (bicza)</gloss>
+            <gloss xml:lang="pol">mocno i wielokrotnie (uderzając)</gloss>
         </sense>
         <misc>
             <oldPolishJapaneseDictionary>
-                <entries id="52126" dictionaryEntryTypeList="WORD_ADVERB" kana="びしびし" romaji="bishi bishi" uniqueKey="-/びしびし/1"/>
+                <entries id="328340" dictionaryEntryTypeList="WORD_ADVERB,WORD_ADVERB_TO" kana="ビシビシ" romaji="bishi bishi" uniqueKey="-/ビシビシ/1"/>
+                <entries id="52126" dictionaryEntryTypeList="WORD_ADVERB,WORD_ADVERB_TO" kana="びしびし" romaji="bishi bishi" uniqueKey="-/びしびし/1"/>
                 <attributeList type="PRIORITY" value="255"/>
                 <groupsList>OTHER</groupsList>
             </oldPolishJapaneseDictionary>
@@ -39326,6 +39460,9 @@
             <gloss xml:lang="eng">ideally</gloss>
             <gloss xml:lang="pol">doskonale (dopasowane)</gloss>
             <gloss xml:lang="pol">idealnie</gloss>
+            <gloss xml:lang="pol">idealnie pasujący</gloss>
+            <gloss xml:lang="pol">w sam raz</gloss>
+            <gloss xml:lang="pol">jak ulał</gloss>
         </sense>
         <misc>
             <oldPolishJapaneseDictionary>
@@ -44011,6 +44148,18 @@
             <gloss xml:lang="pol">dobry boże!</gloss>
             <gloss xml:lang="pol">wielkie nieba!</gloss>
         </sense>
+        <sense>
+            <stagr>まあ</stagr>
+            <pos>adverb (fukushi)</pos>
+            <s_inf xml:lang="eng">for emphasis</s_inf>
+            <s_inf xml:lang="pol">dla podkreślenia</s_inf>
+            <gloss xml:lang="eng">really</gloss>
+            <gloss xml:lang="eng">very</gloss>
+            <gloss xml:lang="eng">so</gloss>
+            <gloss xml:lang="pol">naprawdę</gloss>
+            <gloss xml:lang="pol">bardzo</gloss>
+            <gloss xml:lang="pol">tak</gloss>
+        </sense>
         <misc>
             <oldPolishJapaneseDictionary>
                 <entries id="11934" dictionaryEntryTypeList="WORD_ADVERB,WORD_INTERJECTION" kana="まあ" romaji="maa" uniqueKey="-/まあ/1"/>
@@ -46313,13 +46462,14 @@
         <ent_seq>1012770</ent_seq>
         <r_ele>
             <reb kana_type="HIRAGANA" romaji="yake ni">やけに</reb>
+            <re_pri>spec1</re_pri>
         </r_ele>
+        <info xml:lang="eng" inf_type="note">from 自棄</info>
+        <info xml:lang="pol" inf_type="note">od 自棄</info>
         <sense>
             <pos>adverb (fukushi)</pos>
-            <xref type="see" seq="1317520" xk="自棄">自棄</xref>
+            <xref type="see" seq="1317520" xk="自棄" xr="やけ">自棄(やけ)</xref>
             <misc>colloquial</misc>
-            <s_inf xml:lang="eng">from 自棄</s_inf>
-            <s_inf xml:lang="pol">od 自棄</s_inf>
             <gloss xml:lang="eng">awfully</gloss>
             <gloss xml:lang="eng">frightfully</gloss>
             <gloss xml:lang="eng">desperately</gloss>
@@ -46333,10 +46483,25 @@
             <gloss xml:lang="pol">przesadnie</gloss>
             <gloss xml:lang="pol">zbytnio</gloss>
         </sense>
+        <sense>
+            <pos>adverb (fukushi)</pos>
+            <misc>colloquial</misc>
+            <gloss xml:lang="eng">unusually</gloss>
+            <gloss xml:lang="eng">strangely</gloss>
+            <gloss xml:lang="eng">unaccountably</gloss>
+            <gloss xml:lang="eng">surprisingly</gloss>
+            <gloss xml:lang="eng">unexpectedly</gloss>
+            <gloss xml:lang="pol">niezwykle</gloss>
+            <gloss xml:lang="pol">dziwnie</gloss>
+            <gloss xml:lang="pol">niewytłumaczalnie</gloss>
+            <gloss xml:lang="pol">zaskakująco</gloss>
+            <gloss xml:lang="pol">niespodziewanie</gloss>
+        </sense>
         <misc>
             <oldPolishJapaneseDictionary>
                 <entries id="86501" dictionaryEntryTypeList="WORD_ADVERB" kana="やけに" romaji="yake ni" uniqueKey="-/やけに/1"/>
-                <attributeList type="PRIORITY" value="255"/>
+                <attributeList type="COMMON_WORD"/>
+                <attributeList type="PRIORITY" value="104"/>
                 <groupsList>OTHER</groupsList>
             </oldPolishJapaneseDictionary>
         </misc>
@@ -48165,6 +48330,7 @@
             <gloss xml:lang="eng">appearing ...</gloss>
             <gloss xml:lang="pol">wydawać się</gloss>
             <gloss xml:lang="pol">wyglądający jak</gloss>
+            <gloss xml:lang="pol">wyglądający na</gloss>
         </sense>
         <sense>
             <pos>suffix</pos>
@@ -48179,6 +48345,7 @@
             <gloss xml:lang="eng">worthy of the name ...</gloss>
             <gloss xml:lang="pol">jak ...</gloss>
             <gloss xml:lang="pol">typowy ...</gloss>
+            <gloss xml:lang="pol">typowy dla ...</gloss>
             <gloss xml:lang="pol">odpowiedni dla ...</gloss>
             <gloss xml:lang="pol">stający się ...</gloss>
             <gloss xml:lang="pol">godny nazwy ...</gloss>
@@ -48503,12 +48670,12 @@
     <entry>
         <ent_seq>1013350</ent_seq>
         <r_ele>
-            <reb kana_type="HIRAGANA" romaji="wi">ゐ</reb>
+            <reb kana_type="HIRAGANA_EXCEPTION" romaji="wi">ゐ</reb>
         </r_ele>
         <sense>
             <pos>unclassified</pos>
             <misc>obsolete term</misc>
-            <s_inf xml:lang="pol">znak hiragana obecnie nieużywany</s_inf>
+            <s_inf xml:lang="pol">historyczny znak hiragana, obecnie nieużywany</s_inf>
             <gloss xml:lang="eng">hiragana "wi" (historical kana)</gloss>
             <gloss xml:lang="pol">wi</gloss>
         </sense>
@@ -51343,10 +51510,23 @@
         </r_ele>
         <sense>
             <pos>noun (common) (futsuumeishi)</pos>
-            <s_inf xml:lang="pol">rodzaj roślin należący do rodziny kosaćcowatych, ang: iris</s_inf>
-            <gloss xml:lang="eng">iris</gloss>
+            <s_inf xml:lang="pol">szczególnie uprawna odmiana, ang: iris</s_inf>
+            <gloss xml:lang="eng">iris (plant; esp. a cultivated variety)</gloss>
             <gloss xml:lang="pol">irys</gloss>
             <gloss xml:lang="pol">kosaciec</gloss>
+        </sense>
+        <sense>
+            <pos>noun (common) (futsuumeishi)</pos>
+            <field>photography</field>
+            <s_inf xml:lang="pol">część obiektywu regulująca wielkość otworu na drodze strumienia światła</s_inf>
+            <gloss xml:lang="eng">iris diaphragm (of a camera)</gloss>
+            <gloss xml:lang="pol">irysowa przysłona fotograficzna</gloss>
+        </sense>
+        <sense>
+            <pos>noun (common) (futsuumeishi)</pos>
+            <field>anatomy</field>
+            <gloss xml:lang="eng">iris</gloss>
+            <gloss xml:lang="pol">tęczówka oka</gloss>
         </sense>
         <misc>
             <oldPolishJapaneseDictionary>
@@ -54129,6 +54309,8 @@
         </r_ele>
         <sense>
             <pos>noun (common) (futsuumeishi)</pos>
+            <xref type="see" seq="1992610" xk="広場恐怖症">広場恐怖症</xref>
+            <field>psychiatry</field>
             <s_inf xml:lang="pol">lęk przed otwartymi przestrzeniami, ang: agoraphobia</s_inf>
             <gloss xml:lang="eng">agoraphobia</gloss>
             <gloss xml:lang="pol">agorafobia</gloss>
@@ -62204,8 +62386,15 @@
         </r_ele>
         <sense>
             <pos>noun (common) (futsuumeishi)</pos>
-            <s_inf xml:lang="pol">np. ze zdjęciami</s_inf>
-            <gloss xml:lang="eng">album</gloss>
+            <s_inf xml:lang="pol">np. ze zdjęciami, pieczątkami i etc</s_inf>
+            <gloss xml:lang="eng">album (for photographs, stamps, etc.)</gloss>
+            <gloss xml:lang="pol">album</gloss>
+        </sense>
+        <sense>
+            <pos>noun (common) (futsuumeishi)</pos>
+            <field>music</field>
+            <s_inf xml:lang="pol">zbiór nagrań muzycznych</s_inf>
+            <gloss xml:lang="eng">album (collection of recorded music)</gloss>
             <gloss xml:lang="pol">album</gloss>
         </sense>
         <misc>
@@ -63341,9 +63530,23 @@
         </r_ele>
         <sense>
             <pos>noun (common) (futsuumeishi)</pos>
-            <s_inf xml:lang="pol">ang: angle</s_inf>
-            <gloss xml:lang="eng">angle</gloss>
+            <s_inf xml:lang="pol">szczególnie kamery, ang: angle</s_inf>
+            <gloss xml:lang="eng">angle (esp. of a camera)</gloss>
             <gloss xml:lang="pol">kąt</gloss>
+        </sense>
+        <sense>
+            <pos>noun (common) (futsuumeishi)</pos>
+            <gloss xml:lang="eng">viewpoint</gloss>
+            <gloss xml:lang="eng">perspective</gloss>
+            <gloss xml:lang="pol">punkt widzenia</gloss>
+            <gloss xml:lang="pol">perspektywa</gloss>
+        </sense>
+        <sense>
+            <pos>noun (common) (futsuumeishi)</pos>
+            <gloss xml:lang="eng">angle iron</gloss>
+            <gloss xml:lang="eng">angle bar</gloss>
+            <gloss xml:lang="pol">kątownik</gloss>
+            <gloss xml:lang="pol">pręt kątowy</gloss>
         </sense>
         <misc>
             <oldPolishJapaneseDictionary>
@@ -63462,10 +63665,21 @@
             <pos>noun or participle which takes the aux. verb suru</pos>
             <pos>transitive verb</pos>
             <pos>intransitive verb</pos>
+            <field>music</field>
             <s_inf xml:lang="pol">dodatkowy utwór grany na koniec koncertu, ang: encore</s_inf>
             <gloss xml:lang="eng">encore</gloss>
             <gloss xml:lang="pol">bis</gloss>
             <gloss xml:lang="pol">bisowanie</gloss>
+        </sense>
+        <sense>
+            <pos>noun (common) (futsuumeishi)</pos>
+            <gloss xml:lang="eng">repeat performance</gloss>
+            <gloss xml:lang="eng">rerun</gloss>
+            <gloss xml:lang="eng">repeat broadcast</gloss>
+            <gloss xml:lang="pol">powtórka</gloss>
+            <gloss xml:lang="pol">powtórka występu</gloss>
+            <gloss xml:lang="pol">powtórka transmisji</gloss>
+            <gloss xml:lang="pol">retransmisja</gloss>
         </sense>
         <misc>
             <oldPolishJapaneseDictionary>
@@ -65646,9 +65860,9 @@
         </r_ele>
         <sense>
             <pos>noun (common) (futsuumeishi)</pos>
-            <s_inf xml:lang="pol">ang: East Coast</s_inf>
+            <s_inf xml:lang="pol">ang: east coast</s_inf>
             <gloss xml:lang="eng">east coast</gloss>
-            <gloss xml:lang="pol">Wschodnie Wybrzeże</gloss>
+            <gloss xml:lang="pol">wschodnie wybrzeże</gloss>
         </sense>
         <misc>
             <oldPolishJapaneseDictionary>
@@ -67646,6 +67860,8 @@
             <gloss xml:lang="eng">harming one's image</gloss>
             <gloss xml:lang="eng">worsening of one's image</gloss>
             <gloss xml:lang="pol">rujnowanie swojego wizerunku</gloss>
+            <gloss xml:lang="pol">szkodzenie własnemu wizerunkowi</gloss>
+            <gloss xml:lang="pol">pogorszenie własnego wizerunku</gloss>
         </sense>
         <misc>
             <oldPolishJapaneseDictionary>
@@ -74036,9 +74252,8 @@
         <lsource xml:lang="ger">Impotenz</lsource>
         <sense>
             <pos>noun (common) (futsuumeishi)</pos>
-            <s_inf xml:lang="pol">niem: Impotenz</s_inf>
             <gloss xml:lang="eng">(sexual) impotence</gloss>
-            <gloss xml:lang="pol">impotencja</gloss>
+            <gloss xml:lang="pol">impotencja seksualna</gloss>
         </sense>
         <misc>
             <oldPolishJapaneseDictionary>
@@ -74077,7 +74292,11 @@
     <entry>
         <ent_seq>1024850</ent_seq>
         <r_ele>
+            <reb kana_type="KATAKANA" romaji="inbarianto">インバリアント</reb>
+        </r_ele>
+        <r_ele>
             <reb kana_type="KATAKANA" romaji="invarianto">インヴァリアント</reb>
+            <re_inf>search-only kana form</re_inf>
         </r_ele>
         <sense>
             <pos>noun (common) (futsuumeishi)</pos>
@@ -74088,6 +74307,7 @@
         </sense>
         <misc>
             <oldPolishJapaneseDictionary>
+                <entries id="328131" dictionaryEntryTypeList="WORD_NOUN" kana="インバリアント" romaji="inbarianto" uniqueKey="-/インバリアント/1"/>
                 <entries id="253842" dictionaryEntryTypeList="WORD_NOUN" kana="インヴァリアント" romaji="invarianto" uniqueKey="-/インヴァリアント/1"/>
                 <attributeList type="PRIORITY" value="255"/>
                 <groupsList>OTHER</groupsList>
@@ -75257,6 +75477,15 @@
             <gloss xml:lang="eng">virus</gloss>
             <gloss xml:lang="pol">wirus</gloss>
             <gloss xml:lang="pol">wirusowy</gloss>
+        </sense>
+        <sense>
+            <pos>noun (common) (futsuumeishi)</pos>
+            <xref type="see" seq="1053490" xr="コンピューターウイルス">コンピューターウイルス</xref>
+            <field>computing</field>
+            <misc>abbreviation</misc>
+            <gloss xml:lang="eng">computer virus</gloss>
+            <gloss xml:lang="eng">virus</gloss>
+            <gloss xml:lang="pol">wirus komputerowy</gloss>
         </sense>
         <misc>
             <oldPolishJapaneseDictionary>
@@ -77050,6 +77279,7 @@
             <gloss xml:lang="eng">wet suit</gloss>
             <gloss xml:lang="pol">pianka do nurkowania</gloss>
             <gloss xml:lang="pol">strój piankowy do nurkowania</gloss>
+            <gloss xml:lang="pol">kombinezon do nurkowania</gloss>
             <gloss xml:lang="pol">skafander</gloss>
         </sense>
         <misc>
@@ -79174,6 +79404,11 @@
         </r_ele>
         <r_ele>
             <reb kana_type="KATAKANA" romaji="eyaa">エヤー</reb>
+            <re_inf>out-dated or obsolete kana usage</re_inf>
+        </r_ele>
+        <r_ele>
+            <reb kana_type="KATAKANA" romaji="eya">エヤ</reb>
+            <re_inf>out-dated or obsolete kana usage</re_inf>
         </r_ele>
         <sense>
             <pos>noun (common) (futsuumeishi)</pos>
@@ -79181,11 +79416,44 @@
             <gloss xml:lang="eng">air</gloss>
             <gloss xml:lang="pol">powietrze</gloss>
         </sense>
+        <sense>
+            <pos>noun (common) (futsuumeishi)</pos>
+            <gloss xml:lang="eng">compressed air</gloss>
+            <gloss xml:lang="pol">sprężone powietrze</gloss>
+        </sense>
+        <sense>
+            <pos>prefix</pos>
+            <s_inf xml:lang="pol">ang: air</s_inf>
+            <gloss xml:lang="eng">air (transport)</gloss>
+            <gloss xml:lang="eng">aviation</gloss>
+            <gloss xml:lang="pol">transport lotniczy</gloss>
+            <gloss xml:lang="pol">lotnictwo</gloss>
+        </sense>
+        <sense>
+            <pos>noun (common) (futsuumeishi)</pos>
+            <field>sports</field>
+            <s_inf xml:lang="pol">w narciarstwie freestyle’owym</s_inf>
+            <gloss xml:lang="eng">aerial maneuver (in freestyle skiing)</gloss>
+            <gloss xml:lang="pol">manewr powietrzny</gloss>
+        </sense>
+        <sense>
+            <pos>noun (common) (futsuumeishi)</pos>
+            <pos>prefix</pos>
+            <xref type="see" seq="2121570" xr="エアギター">エアギター</xref>
+            <misc>colloquial</misc>
+            <gloss xml:lang="eng">pretend</gloss>
+            <gloss xml:lang="eng">imaginary</gloss>
+            <gloss xml:lang="eng">mimed</gloss>
+            <gloss xml:lang="pol">udawany</gloss>
+            <gloss xml:lang="pol">wyimaginowany</gloss>
+            <gloss xml:lang="pol">naśladowany</gloss>
+        </sense>
         <misc>
             <oldPolishJapaneseDictionary>
-                <entries id="43716" dictionaryEntryTypeList="WORD_NOUN" kana="エア" romaji="ea" uniqueKey="-/エア/1"/>
-                <entries id="43621" dictionaryEntryTypeList="WORD_NOUN" kana="エアー" romaji="eaa" uniqueKey="-/エアー/1"/>
-                <entries id="43717" dictionaryEntryTypeList="WORD_NOUN" kana="エヤー" romaji="eyaa" uniqueKey="-/エヤー/1"/>
+                <entries id="43716" dictionaryEntryTypeList="WORD_NOUN,WORD_PREFIX" kana="エア" romaji="ea" uniqueKey="-/エア/1"/>
+                <entries id="43621" dictionaryEntryTypeList="WORD_NOUN,WORD_PREFIX" kana="エアー" romaji="eaa" uniqueKey="-/エアー/1"/>
+                <entries id="43717" dictionaryEntryTypeList="WORD_NOUN,WORD_PREFIX" kana="エヤー" romaji="eyaa" uniqueKey="-/エヤー/1"/>
+                <entries id="328610" dictionaryEntryTypeList="WORD_NOUN,WORD_PREFIX" kana="エヤ" romaji="eya" uniqueKey="-/エヤ/1"/>
                 <attributeList type="COMMON_WORD"/>
                 <attributeList type="PRIORITY" value="101"/>
                 <groupsList>OTHER</groupsList>
@@ -79694,9 +79962,10 @@
         <sense>
             <pos>noun (common) (futsuumeishi)</pos>
             <xref type="see" seq="2831720" sno="1" xr="ハンドドライヤー">ハンドドライヤー[1]</xref>
-            <s_inf xml:lang="pol">ang: air towel</s_inf>
+            <s_inf xml:lang="pol">np. po umyciu</s_inf>
             <gloss xml:lang="eng">hand dryer</gloss>
-            <gloss xml:lang="pol">maszyna służąca do osuszania rąk (np. po umyciu)</gloss>
+            <gloss xml:lang="pol">suszarka do rąk</gloss>
+            <gloss xml:lang="pol">maszyna służąca do osuszania rąk</gloss>
         </sense>
         <misc>
             <oldPolishJapaneseDictionary>
@@ -91668,7 +91937,7 @@
             <pos>nouns which may take the genitive case particle 'no'</pos>
             <pos>noun (common) (futsuumeishi)</pos>
             <field>sports</field>
-            <s_inf xml:lang="pol">ang: overhand</s_inf>
+            <s_inf xml:lang="pol">ang: ang: overhand</s_inf>
             <gloss xml:lang="eng">overhand</gloss>
             <gloss xml:lang="eng">overarm</gloss>
             <gloss xml:lang="pol">znad głowy</gloss>
@@ -91744,7 +92013,7 @@
         <sense>
             <pos>noun (common) (futsuumeishi)</pos>
             <field>golf</field>
-            <s_inf xml:lang="pol">golf, ang: over par</s_inf>
+            <s_inf xml:lang="pol">ang: over par</s_inf>
             <gloss xml:lang="eng">over par</gloss>
             <gloss xml:lang="pol">ponad par</gloss>
         </sense>
@@ -91800,11 +92069,10 @@
         <sense>
             <pos>noun (common) (futsuumeishi)</pos>
             <field>baseball</field>
-            <s_inf xml:lang="pol">ang: over fence</s_inf>
             <gloss xml:lang="eng">home run</gloss>
             <gloss xml:lang="eng">ball hit over the fence</gloss>
-            <gloss xml:lang="pol">przez płot</gloss>
-            <gloss xml:lang="pol">przez przeszkodę</gloss>
+            <gloss xml:lang="pol">home run</gloss>
+            <gloss xml:lang="pol">piłka wyrzucona poza ogrodzenie</gloss>
         </sense>
         <misc>
             <oldPolishJapaneseDictionary>
@@ -93636,7 +93904,7 @@
         </r_ele>
         <sense>
             <pos>noun (common) (futsuumeishi)</pos>
-            <s_inf xml:lang="pol">ang: oral method</s_inf>
+            <s_inf xml:lang="pol">nauczania języków obcych, ang: oral method</s_inf>
             <gloss xml:lang="eng">oral method (of teaching foreign language)</gloss>
             <gloss xml:lang="pol">metoda ustna</gloss>
         </sense>
@@ -97426,7 +97694,7 @@
         <sense>
             <pos>noun (common) (futsuumeishi)</pos>
             <pos>noun or participle which takes the aux. verb suru</pos>
-            <xref type="see" seq="1035260" xr="オペレーション">オペレーション</xref>
+            <xref type="see" seq="1035260" sno="1" xr="オペレーション">オペレーション[1]</xref>
             <misc>abbreviation</misc>
             <gloss xml:lang="eng">operation</gloss>
             <gloss xml:lang="pol">operacja</gloss>
@@ -97625,7 +97893,37 @@
             <pos>noun (common) (futsuumeishi)</pos>
             <s_inf xml:lang="pol">ang: operation</s_inf>
             <gloss xml:lang="eng">operation</gloss>
+            <gloss xml:lang="eng">running (of equipment, etc.)</gloss>
+            <gloss xml:lang="pol">działanie</gloss>
+            <gloss xml:lang="pol">praca (np. urządzenia)</gloss>
+        </sense>
+        <sense>
+            <pos>noun (common) (futsuumeishi)</pos>
+            <field>medicine</field>
+            <s_inf xml:lang="pol">ang: operation</s_inf>
+            <gloss xml:lang="eng">surgery</gloss>
+            <gloss xml:lang="eng">surgical operation</gloss>
             <gloss xml:lang="pol">operacja</gloss>
+            <gloss xml:lang="pol">operacja chirurgiczna</gloss>
+        </sense>
+        <sense>
+            <pos>noun (common) (futsuumeishi)</pos>
+            <field>finance</field>
+            <s_inf xml:lang="pol">wykonana przez bank centralny</s_inf>
+            <gloss xml:lang="eng">open market operation (by a central bank)</gloss>
+            <gloss xml:lang="pol">operacja na otwartym rynku</gloss>
+        </sense>
+        <sense>
+            <pos>noun (common) (futsuumeishi)</pos>
+            <field>military</field>
+            <gloss xml:lang="eng">military operation</gloss>
+            <gloss xml:lang="pol">operacja wojskowa</gloss>
+        </sense>
+        <sense>
+            <pos>noun (common) (futsuumeishi)</pos>
+            <field>mathematics</field>
+            <gloss xml:lang="eng">mathematical operation</gloss>
+            <gloss xml:lang="pol">operacja matematyczna</gloss>
         </sense>
         <misc>
             <oldPolishJapaneseDictionary>
@@ -100984,6 +101282,7 @@
             <s_inf xml:lang="pol">ang: car life</s_inf>
             <gloss xml:lang="eng">car life</gloss>
             <gloss xml:lang="pol">życie w samochodzie</gloss>
+            <gloss xml:lang="pol">samochodowe życie</gloss>
         </sense>
         <misc>
             <oldPolishJapaneseDictionary>
@@ -101568,7 +101867,7 @@
         </r_ele>
         <sense>
             <pos>noun (common) (futsuumeishi)</pos>
-            <s_inf xml:lang="pol">w boksie, ang: counterblow</s_inf>
+            <s_inf xml:lang="pol">np. w boksie, ang: counterblow</s_inf>
             <gloss xml:lang="eng">counterblow</gloss>
             <gloss xml:lang="pol">kontra</gloss>
         </sense>
@@ -105626,6 +105925,20 @@
             <gloss xml:lang="eng">karaoke</gloss>
             <gloss xml:lang="pol">karaoke</gloss>
         </sense>
+        <sense>
+            <pos>noun (common) (futsuumeishi)</pos>
+            <misc>word usually written using kana alone</misc>
+            <gloss xml:lang="eng">karaoke backing track</gloss>
+            <gloss xml:lang="eng">recorded accompaniment (without vocals)</gloss>
+            <gloss xml:lang="pol">podkład do karaoke</gloss>
+            <gloss xml:lang="pol">nagrany akompaniament (bez wokalu)</gloss>
+        </sense>
+        <sense>
+            <pos>noun (common) (futsuumeishi)</pos>
+            <misc>word usually written using kana alone</misc>
+            <gloss xml:lang="eng">karaoke machine</gloss>
+            <gloss xml:lang="pol">urządzenie do karaoke</gloss>
+        </sense>
         <misc>
             <oldPolishJapaneseDictionary>
                 <entries id="26484" dictionaryEntryTypeList="WORD_NOUN" kanji="空オケ" kana="からオケ" romaji="kara oke" uniqueKey="空オケ/からオケ/1"/>
@@ -107316,9 +107629,9 @@
         <sense>
             <pos>noun (common) (futsuumeishi)</pos>
             <misc>rare term</misc>
-            <s_inf xml:lang="pol">ang: country school</s_inf>
             <gloss xml:lang="eng">outdoor school</gloss>
-            <gloss xml:lang="pol">szkoła wiejska</gloss>
+            <gloss xml:lang="pol">szkoła plenerowa</gloss>
+            <gloss xml:lang="pol">szkoła w plenerze</gloss>
         </sense>
         <misc>
             <oldPolishJapaneseDictionary>
@@ -107363,7 +107676,7 @@
         <sense>
             <pos>noun (common) (futsuumeishi)</pos>
             <field>finance</field>
-            <s_inf xml:lang="pol">ang: country risk</s_inf>
+            <s_inf xml:lang="pol">ryzyko związane z inwestowaniem lub udzielaniem kredytów w danym kraju, ang: country risk</s_inf>
             <gloss xml:lang="eng">country risk (risk of investing or lending in a country)</gloss>
             <gloss xml:lang="pol">ryzyko kraju</gloss>
         </sense>
@@ -110325,9 +110638,8 @@
         <lsource ls_wasei="y" xml:lang="eng">key club</lsource>
         <sense>
             <pos>noun (common) (futsuumeishi)</pos>
-            <s_inf xml:lang="pol">ang: key club</s_inf>
             <gloss xml:lang="eng">members-only nightclub</gloss>
-            <gloss xml:lang="pol">kluczowy klub</gloss>
+            <gloss xml:lang="pol">klub nocny tylko dla członków</gloss>
         </sense>
         <misc>
             <oldPolishJapaneseDictionary>
@@ -110729,9 +111041,23 @@
         </r_ele>
         <sense>
             <pos>noun (common) (futsuumeishi)</pos>
-            <s_inf xml:lang="pol">ang: keyboard</s_inf>
-            <gloss xml:lang="eng">keyboard</gloss>
+            <s_inf xml:lang="pol">np. komputera, maszyny do pisania, ang: keyboard</s_inf>
+            <gloss xml:lang="eng">keyboard (of a computer, typewriter, etc.)</gloss>
             <gloss xml:lang="pol">klawiatura</gloss>
+        </sense>
+        <sense>
+            <pos>noun (common) (futsuumeishi)</pos>
+            <field>music</field>
+            <s_inf xml:lang="pol">np. fortepianu, organów itp., ang: keyboard</s_inf>
+            <gloss xml:lang="eng">keyboard (of a piano, organ, etc.)</gloss>
+            <gloss xml:lang="pol">klawiatura</gloss>
+        </sense>
+        <sense>
+            <pos>noun (common) (futsuumeishi)</pos>
+            <field>music</field>
+            <s_inf xml:lang="pol">zwłaszcza keyboard elektroniczny</s_inf>
+            <gloss xml:lang="eng">keyboard instrument (esp. an electronic keyboard)</gloss>
+            <gloss xml:lang="pol">instrument klawiszowy</gloss>
         </sense>
         <misc>
             <oldPolishJapaneseDictionary>
@@ -113803,6 +114129,24 @@
             <gloss xml:lang="pol">obozowisko</gloss>
             <gloss xml:lang="pol">obozowanie</gloss>
         </sense>
+        <sense>
+            <pos>noun (common) (futsuumeishi)</pos>
+            <field>sports</field>
+            <gloss xml:lang="eng">training camp</gloss>
+            <gloss xml:lang="pol">obóz treningowy</gloss>
+        </sense>
+        <sense>
+            <pos>noun (common) (futsuumeishi)</pos>
+            <field>military</field>
+            <gloss xml:lang="eng">military camp</gloss>
+            <gloss xml:lang="pol">obóz wojskowy</gloss>
+        </sense>
+        <sense>
+            <pos>noun (common) (futsuumeishi)</pos>
+            <s_inf xml:lang="pol">dla uchodźców, więźniów itp.</s_inf>
+            <gloss xml:lang="eng">camp (for refugees, prisoners, etc.)</gloss>
+            <gloss xml:lang="pol">obóz</gloss>
+        </sense>
         <misc>
             <oldPolishJapaneseDictionary>
                 <entries id="810" dictionaryEntryTypeList="WORD_NOUN" kana="キャンプ" romaji="kyanpu" uniqueKey="-/キャンプ/1"/>
@@ -114020,6 +114364,7 @@
             <s_inf xml:lang="pol">ang: cutie</s_inf>
             <gloss xml:lang="eng">cutie</gloss>
             <gloss xml:lang="pol">ślicznotka</gloss>
+            <gloss xml:lang="pol">słodziak</gloss>
         </sense>
         <misc>
             <oldPolishJapaneseDictionary>
@@ -117125,7 +117470,7 @@
     <entry>
         <ent_seq>1043600</ent_seq>
         <r_ele>
-            <reb kana_type="KATAKANA" romaji="kuooku">クォーク</reb>
+            <reb kana_type="KATAKANA_EXCEPTION" romaji="kuooku">クォーク</reb>
         </r_ele>
         <r_ele>
             <reb kana_type="KATAKANA" romaji="kuooku">クオーク</reb>
@@ -118123,10 +118468,50 @@
         </r_ele>
         <sense>
             <pos>noun (common) (futsuumeishi)</pos>
+            <s_inf xml:lang="pol">grupa uczniów, ang: class</s_inf>
+            <gloss xml:lang="eng">class (group of students)</gloss>
+            <gloss xml:lang="pol">klasa</gloss>
+        </sense>
+        <sense>
+            <pos>noun (common) (futsuumeishi)</pos>
             <s_inf xml:lang="pol">ang: class</s_inf>
             <gloss xml:lang="eng">class</gloss>
+            <gloss xml:lang="eng">category</gloss>
+            <gloss xml:lang="eng">type</gloss>
             <gloss xml:lang="pol">klasa</gloss>
-            <gloss xml:lang="pol">grupa</gloss>
+            <gloss xml:lang="pol">kategoria</gloss>
+            <gloss xml:lang="pol">typ</gloss>
+        </sense>
+        <sense>
+            <pos>noun (common) (futsuumeishi)</pos>
+            <s_inf xml:lang="pol">ang: class</s_inf>
+            <gloss xml:lang="eng">rank</gloss>
+            <gloss xml:lang="eng">grade</gloss>
+            <gloss xml:lang="eng">level</gloss>
+            <gloss xml:lang="pol">pozycja</gloss>
+            <gloss xml:lang="pol">stopień</gloss>
+            <gloss xml:lang="pol">poziom</gloss>
+        </sense>
+        <sense>
+            <pos>noun (common) (futsuumeishi)</pos>
+            <field>computing</field>
+            <s_inf xml:lang="pol">w programowaniu obiektowym, ang: class</s_inf>
+            <gloss xml:lang="eng">class (in object-oriented programming)</gloss>
+            <gloss xml:lang="pol">klasa</gloss>
+        </sense>
+        <sense>
+            <pos>noun (common) (futsuumeishi)</pos>
+            <field>mathematics</field>
+            <s_inf xml:lang="pol">w teorii zbiorów, ang: class</s_inf>
+            <gloss xml:lang="eng">class (in set theory)</gloss>
+            <gloss xml:lang="pol">klasa</gloss>
+        </sense>
+        <sense>
+            <pos>noun (common) (futsuumeishi)</pos>
+            <field>biology</field>
+            <s_inf xml:lang="pol">stopień taksonomiczny, ang: class</s_inf>
+            <gloss xml:lang="eng">class (taxonomic rank)</gloss>
+            <gloss xml:lang="pol">klasa</gloss>
         </sense>
         <misc>
             <oldPolishJapaneseDictionary>
@@ -119197,6 +119582,8 @@
             <xref type="see" seq="1958520" xr="アイスクリームサンデー">アイスクリームサンデー</xref>
             <s_inf xml:lang="pol">ang: cream sundae</s_inf>
             <gloss xml:lang="eng">ice cream sundae</gloss>
+            <gloss xml:lang="pol">deser lodowy</gloss>
+            <gloss xml:lang="pol">puchar lodowy</gloss>
             <gloss xml:lang="pol">kremowy deser lodowy</gloss>
         </sense>
         <misc>
@@ -119911,7 +120298,18 @@
             <pos>noun (common) (futsuumeishi)</pos>
             <s_inf xml:lang="pol">ang: crystal</s_inf>
             <gloss xml:lang="eng">crystal</gloss>
+            <gloss xml:lang="eng">rock crystal</gloss>
             <gloss xml:lang="pol">kryształ</gloss>
+            <gloss xml:lang="pol">kryształ górski</gloss>
+        </sense>
+        <sense>
+            <pos>noun (common) (futsuumeishi)</pos>
+            <xref type="see" seq="1044770" xr="クリスタルガラス">クリスタルガラス</xref>
+            <misc>abbreviation</misc>
+            <gloss xml:lang="eng">crystal glass</gloss>
+            <gloss xml:lang="eng">crystal (glassware)</gloss>
+            <gloss xml:lang="pol">kryształowe szkło</gloss>
+            <gloss xml:lang="pol">kryształ (wyroby szklane)</gloss>
         </sense>
         <misc>
             <oldPolishJapaneseDictionary>
@@ -121005,6 +121403,13 @@
             <gloss xml:lang="pol">crêpe</gloss>
             <gloss xml:lang="pol">naleśnik</gloss>
         </sense>
+        <sense>
+            <pos>noun (common) (futsuumeishi)</pos>
+            <s_inf xml:lang="pol">rodzaj tkaniny</s_inf>
+            <gloss xml:lang="eng">crepe (fabric)</gloss>
+            <gloss xml:lang="eng">crape</gloss>
+            <gloss xml:lang="pol">krepa</gloss>
+        </sense>
         <misc>
             <oldPolishJapaneseDictionary>
                 <entries id="16053" dictionaryEntryTypeList="WORD_NOUN" kana="クレープ" romaji="kureepu" uniqueKey="-/クレープ/1"/>
@@ -122004,7 +122409,7 @@
         <sense>
             <pos>noun (common) (futsuumeishi)</pos>
             <field>boxing</field>
-            <s_inf xml:lang="pol">np. w boksie, ang: cross counter</s_inf>
+            <s_inf xml:lang="pol">ang: cross counter</s_inf>
             <gloss xml:lang="eng">cross-counter</gloss>
             <gloss xml:lang="pol">wzajemny, jednoczesny atak</gloss>
         </sense>
@@ -122331,6 +122736,7 @@
         </r_ele>
         <r_ele>
             <reb kana_type="KATAKANA_EXCEPTION" romaji="kurosuwaado pazuru">クロス・ワード・パズル</reb>
+            <re_inf>search-only kana form</re_inf>
         </r_ele>
         <sense>
             <pos>noun (common) (futsuumeishi)</pos>
@@ -125744,6 +126150,7 @@
             <gloss xml:lang="eng">group discussion</gloss>
             <gloss xml:lang="pol">dyskusja grupowa</gloss>
             <gloss xml:lang="pol">grupowa dyskusja</gloss>
+            <gloss xml:lang="pol">dyskusja w grupie</gloss>
         </sense>
         <misc>
             <oldPolishJapaneseDictionary>
@@ -127601,14 +128008,14 @@
         <lsource xml:lang="ger"></lsource>
         <sense>
             <pos>noun (common) (futsuumeishi)</pos>
-            <pos>nouns which may take the genitive case particle 'no'</pos>
+            <field>medicine</field>
             <s_inf xml:lang="pol">przerośnięta, guzowata, stwardniała blizna, która powstaje w skórze pod wpływem urazu lub bez uchwytnej przyczyny</s_inf>
             <gloss xml:lang="eng">keloid</gloss>
             <gloss xml:lang="pol">keloid</gloss>
         </sense>
         <misc>
             <oldPolishJapaneseDictionary>
-                <entries id="20254" dictionaryEntryTypeList="WORD_NOUN,WORD_ADJECTIVE_NO" kana="ケロイド" romaji="keroido" uniqueKey="-/ケロイド/1"/>
+                <entries id="20254" dictionaryEntryTypeList="WORD_NOUN" kana="ケロイド" romaji="keroido" uniqueKey="-/ケロイド/1"/>
                 <attributeList type="COMMON_WORD"/>
                 <attributeList type="PRIORITY" value="101"/>
                 <groupsList>OTHER</groupsList>
@@ -127783,9 +128190,47 @@
             <pos>noun (common) (futsuumeishi)</pos>
             <s_inf xml:lang="pol">ang: gauge</s_inf>
             <gloss xml:lang="eng">gauge</gloss>
+            <gloss xml:lang="eng">measuring instrument</gloss>
             <gloss xml:lang="pol">miernik</gloss>
             <gloss xml:lang="pol">wskaźnik</gloss>
             <gloss xml:lang="pol">licznik</gloss>
+            <gloss xml:lang="pol">przyrząd pomiarowy</gloss>
+        </sense>
+        <sense>
+            <pos>noun (common) (futsuumeishi)</pos>
+            <field>railway</field>
+            <gloss xml:lang="eng">track gauge</gloss>
+            <gloss xml:lang="pol">rozstaw torów</gloss>
+            <gloss xml:lang="pol">rozstaw szyn</gloss>
+        </sense>
+        <sense>
+            <pos>noun (common) (futsuumeishi)</pos>
+            <s_inf xml:lang="pol">liczba oczek i rzędów na jednostkę długości</s_inf>
+            <gloss xml:lang="eng">knitting gauge (stitches and rows per unit length)</gloss>
+            <gloss xml:lang="pol">gęstość dziania</gloss>
+        </sense>
+        <sense>
+            <pos>noun (common) (futsuumeishi)</pos>
+            <xref type="see" seq="1963820" xk="ゲージ理論">ゲージ理論</xref>
+            <field>physics</field>
+            <s_inf xml:lang="pol">ang: gauge</s_inf>
+            <gloss xml:lang="eng">gauge (in gauge theory)</gloss>
+            <gloss xml:lang="pol">cechowanie</gloss>
+        </sense>
+        <sense>
+            <pos>noun (common) (futsuumeishi)</pos>
+            <field>video games</field>
+            <s_inf xml:lang="pol">energii,, stanu zdrowia, poziomu mocy itp.</s_inf>
+            <gloss xml:lang="eng">on-screen meter (for health, power, etc.)</gloss>
+            <gloss xml:lang="eng">bar</gloss>
+            <gloss xml:lang="pol">wskaźnik na ekranie</gloss>
+            <gloss xml:lang="pol">pasek</gloss>
+        </sense>
+        <sense>
+            <pos>noun (common) (futsuumeishi)</pos>
+            <s_inf xml:lang="pol">w maszynie do pachinko</s_inf>
+            <gloss xml:lang="eng">pin spacing (on a pachinko machine)</gloss>
+            <gloss xml:lang="pol">odstępy między pinami</gloss>
         </sense>
         <misc>
             <oldPolishJapaneseDictionary>
@@ -127847,6 +128292,13 @@
             <s_inf xml:lang="pol">elektronika, ang: gate</s_inf>
             <gloss xml:lang="eng">logic element</gloss>
             <gloss xml:lang="pol">bramka logiczna</gloss>
+        </sense>
+        <sense>
+            <pos>noun (common) (futsuumeishi)</pos>
+            <field>horse racing</field>
+            <gloss xml:lang="eng">starting gate</gloss>
+            <gloss xml:lang="pol">maszyna startowa</gloss>
+            <gloss xml:lang="pol">bramka startowa</gloss>
         </sense>
         <misc>
             <oldPolishJapaneseDictionary>
@@ -128056,6 +128508,7 @@
             <s_inf xml:lang="pol">ang: game over</s_inf>
             <gloss xml:lang="eng">game over</gloss>
             <gloss xml:lang="pol">koniec gry</gloss>
+            <gloss xml:lang="pol">gra skończona</gloss>
         </sense>
         <misc>
             <oldPolishJapaneseDictionary>
@@ -133330,10 +133783,21 @@
             <pos>transitive verb</pos>
             <s_inf xml:lang="pol">ang: copy</s_inf>
             <gloss xml:lang="eng">copy</gloss>
+            <gloss xml:lang="eng">reproduction</gloss>
             <gloss xml:lang="eng">photocopy</gloss>
+            <gloss xml:lang="eng">cover (of a song)</gloss>
             <gloss xml:lang="pol">kopia</gloss>
             <gloss xml:lang="pol">kopiowanie</gloss>
+            <gloss xml:lang="pol">reprodukcja</gloss>
             <gloss xml:lang="pol">fotokopia</gloss>
+            <gloss xml:lang="pol">cover (piosenki)</gloss>
+        </sense>
+        <sense>
+            <pos>noun (common) (futsuumeishi)</pos>
+            <gloss xml:lang="eng">imitation</gloss>
+            <gloss xml:lang="eng">counterfeit</gloss>
+            <gloss xml:lang="pol">imitacja</gloss>
+            <gloss xml:lang="pol">podróbka</gloss>
         </sense>
         <sense>
             <pos>noun (common) (futsuumeishi)</pos>
@@ -134039,7 +134503,9 @@
             <s_inf xml:lang="pol">ang: comics</s_inf>
             <gloss xml:lang="eng">comics</gloss>
             <gloss xml:lang="eng">comic book</gloss>
+            <gloss xml:lang="eng">manga volume</gloss>
             <gloss xml:lang="pol">komiks</gloss>
+            <gloss xml:lang="pol">tom mangi</gloss>
         </sense>
         <misc>
             <oldPolishJapaneseDictionary>
@@ -134620,13 +135086,13 @@
             <pos>noun (common) (futsuumeishi)</pos>
             <s_inf xml:lang="pol">ang: community paper</s_inf>
             <gloss xml:lang="eng">community paper</gloss>
-            <gloss xml:lang="pol">???</gloss>
+            <gloss xml:lang="pol">gazeta lokalna</gloss>
         </sense>
         <misc>
             <oldPolishJapaneseDictionary>
                 <entries id="82752" dictionaryEntryTypeList="WORD_NOUN" kana="コミュニティーペーパー" romaji="komyunitii peepaa" uniqueKey="-/コミュニティーペーパー/1"/>
                 <entries id="82809" dictionaryEntryTypeList="WORD_NOUN" kana="コミュニティー・ペーパー" romaji="komyunitii peepaa" uniqueKey="-/コミュニティー・ペーパー/1"/>
-                <attributeList type="PRIORITY" value="999"/>
+                <attributeList type="PRIORITY" value="255"/>
                 <groupsList>OTHER</groupsList>
             </oldPolishJapaneseDictionary>
         </misc>
@@ -136718,9 +137184,9 @@
         <sense>
             <pos>noun (common) (futsuumeishi)</pos>
             <field>business</field>
-            <s_inf xml:lang="pol">ang: consumering</s_inf>
+            <s_inf xml:lang="pol">np. marketing, produkcja itp.</s_inf>
             <gloss xml:lang="eng">consumer-first (marketing, manufacturing, etc.)</gloss>
-            <gloss xml:lang="pol">konsumowanie</gloss>
+            <gloss xml:lang="pol">orientacja na konsumenta</gloss>
         </sense>
         <misc>
             <oldPolishJapaneseDictionary>
@@ -137703,19 +138169,33 @@
         <ent_seq>1052650</ent_seq>
         <r_ele>
             <reb kana_type="KATAKANA" romaji="kontentsu">コンテンツ</reb>
+            <re_pri>spec1</re_pri>
         </r_ele>
         <sense>
             <pos>noun (common) (futsuumeishi)</pos>
-            <s_inf xml:lang="pol">ang: contents, content</s_inf>
-            <gloss xml:lang="eng">contents</gloss>
+            <s_inf xml:lang="pol">np. książki, ang: content</s_inf>
+            <gloss xml:lang="eng">contents (e.g. of a book)</gloss>
             <gloss xml:lang="eng">content</gloss>
             <gloss xml:lang="pol">zawartość</gloss>
             <gloss xml:lang="pol">treść</gloss>
         </sense>
+        <sense>
+            <pos>noun (common) (futsuumeishi)</pos>
+            <gloss xml:lang="eng">media content (video, audio, text, etc.)</gloss>
+            <gloss xml:lang="eng">digital content</gloss>
+            <gloss xml:lang="pol">treści multimedialne (wideo, audio, tekst itp.)</gloss>
+            <gloss xml:lang="pol">treści cyfrowe</gloss>
+        </sense>
+        <sense>
+            <pos>noun (common) (futsuumeishi)</pos>
+            <gloss xml:lang="eng">table of contents</gloss>
+            <gloss xml:lang="pol">spis treści</gloss>
+        </sense>
         <misc>
             <oldPolishJapaneseDictionary>
                 <entries id="146719" dictionaryEntryTypeList="WORD_NOUN" kana="コンテンツ" romaji="kontentsu" uniqueKey="-/コンテンツ/1"/>
-                <attributeList type="PRIORITY" value="255"/>
+                <attributeList type="COMMON_WORD"/>
+                <attributeList type="PRIORITY" value="104"/>
                 <groupsList>OTHER</groupsList>
             </oldPolishJapaneseDictionary>
         </misc>
@@ -137748,9 +138228,9 @@
         </r_ele>
         <sense>
             <pos>noun (common) (futsuumeishi)</pos>
-            <s_inf xml:lang="pol">ang: conditioner</s_inf>
+            <s_inf xml:lang="pol">np. do włosów, skóry i etc, ang: conditioner</s_inf>
             <gloss xml:lang="eng">conditioner (hair, skin, etc.)</gloss>
-            <gloss xml:lang="pol">odżywka do włosów</gloss>
+            <gloss xml:lang="pol">odżywka</gloss>
         </sense>
         <misc>
             <oldPolishJapaneseDictionary>
@@ -138077,6 +138557,14 @@
             <gloss xml:lang="eng">control</gloss>
             <gloss xml:lang="pol">kontrola</gloss>
             <gloss xml:lang="pol">nadzór</gloss>
+        </sense>
+        <sense>
+            <pos>noun (common) (futsuumeishi)</pos>
+            <field>baseball</field>
+            <gloss xml:lang="eng">control (of a pitch)</gloss>
+            <gloss xml:lang="eng">pitching accuracy</gloss>
+            <gloss xml:lang="pol">kontrola (rzutu)</gloss>
+            <gloss xml:lang="pol">dokładność rzutu</gloss>
         </sense>
         <misc>
             <oldPolishJapaneseDictionary>
@@ -138579,7 +139067,7 @@
         <sense>
             <pos>noun (common) (futsuumeishi)</pos>
             <field>computing</field>
-            <s_inf xml:lang="pol">informatyka, ang: compiler</s_inf>
+            <s_inf xml:lang="pol">ang: compiler</s_inf>
             <gloss xml:lang="eng">compiler</gloss>
             <gloss xml:lang="pol">kompilator</gloss>
         </sense>
@@ -138602,10 +139090,10 @@
             <pos>noun or participle which takes the aux. verb suru</pos>
             <pos>transitive verb</pos>
             <field>computing</field>
-            <s_inf xml:lang="pol">informatyka, ang: compile</s_inf>
+            <s_inf xml:lang="pol">ang: compile</s_inf>
             <gloss xml:lang="eng">compilation</gloss>
             <gloss xml:lang="eng">compiling</gloss>
-            <gloss xml:lang="pol">kompilator</gloss>
+            <gloss xml:lang="pol">kompilacja</gloss>
             <gloss xml:lang="pol">kompilowanie</gloss>
         </sense>
         <misc>
@@ -138974,7 +139462,7 @@
         </r_ele>
         <sense>
             <pos>noun (common) (futsuumeishi)</pos>
-            <xref type="see" seq="1053320" xr="コンビネーション">コンビネーション</xref>
+            <xref type="see" seq="1053320" sno="1" xr="コンビネーション">コンビネーション[1]</xref>
             <misc>abbreviation</misc>
             <s_inf xml:lang="pol">ang: combination</s_inf>
             <gloss xml:lang="eng">combination</gloss>
@@ -139210,6 +139698,21 @@
             <gloss xml:lang="pol">połączenie</gloss>
             <gloss xml:lang="pol">zestawienie</gloss>
         </sense>
+        <sense>
+            <pos>noun (common) (futsuumeishi)</pos>
+            <field>sports</field>
+            <gloss xml:lang="eng">coordinated play</gloss>
+            <gloss xml:lang="eng">teamwork</gloss>
+            <gloss xml:lang="pol">zgrana gra</gloss>
+            <gloss xml:lang="pol">praca zespołowa</gloss>
+        </sense>
+        <sense>
+            <pos>noun (common) (futsuumeishi)</pos>
+            <field>clothing</field>
+            <gloss xml:lang="eng">one-piece underwear</gloss>
+            <gloss xml:lang="eng">union suit</gloss>
+            <gloss xml:lang="pol">bielizna jednoczęściowa</gloss>
+        </sense>
         <misc>
             <oldPolishJapaneseDictionary>
                 <entries id="13945" dictionaryEntryTypeList="WORD_NOUN" kana="コンビネーション" romaji="konbineeshon" uniqueKey="-/コンビネーション/1"/>
@@ -139337,16 +139840,16 @@
     <entry>
         <ent_seq>1053380</ent_seq>
         <r_ele>
-            <reb kana_type="KATAKANA" romaji="konpyuutaa anime">コンピューターアニメ</reb>
+            <reb kana_type="KATAKANA_EXCEPTION" romaji="konpyuutaa anime">コンピューターアニメ</reb>
         </r_ele>
         <r_ele>
-            <reb kana_type="KATAKANA" romaji="konpyuutaa anime">コンピューター・アニメ</reb>
+            <reb kana_type="KATAKANA_EXCEPTION" romaji="konpyuutaa anime">コンピューター・アニメ</reb>
         </r_ele>
         <sense>
             <pos>noun (common) (futsuumeishi)</pos>
             <field>computing</field>
             <misc>abbreviation</misc>
-            <s_inf xml:lang="pol">skrót, computer animation</s_inf>
+            <s_inf xml:lang="pol">ang: computer animation</s_inf>
             <gloss xml:lang="eng">computer animation</gloss>
             <gloss xml:lang="pol">animacja komputerowa</gloss>
         </sense>
@@ -144533,6 +145036,7 @@
             <pos>noun (common) (futsuumeishi)</pos>
             <xref type="see" seq="1751150" xk="精神分析">精神分析</xref>
             <misc>rare term</misc>
+            <s_inf xml:lang="pol">ang: psychoanalysis</s_inf>
             <gloss xml:lang="eng">psychoanalysis</gloss>
             <gloss xml:lang="pol">psychoanaliza</gloss>
         </sense>
@@ -146241,7 +146745,8 @@
             <pos>noun (common) (futsuumeishi)</pos>
             <s_inf xml:lang="pol">ang: sound man</s_inf>
             <gloss xml:lang="eng">sound man</gloss>
-            <gloss xml:lang="pol">zdrowy mężczyzna</gloss>
+            <gloss xml:lang="pol">dźwiękowiec</gloss>
+            <gloss xml:lang="pol">realizator dźwięku</gloss>
         </sense>
         <misc>
             <oldPolishJapaneseDictionary>
@@ -148883,6 +149388,24 @@
             <gloss xml:lang="pol">wsparcie</gloss>
             <gloss xml:lang="pol">pomoc</gloss>
         </sense>
+        <sense>
+            <pos>noun (common) (futsuumeishi)</pos>
+            <pos>noun or participle which takes the aux. verb suru</pos>
+            <pos>transitive verb</pos>
+            <gloss xml:lang="eng">customer support</gloss>
+            <gloss xml:lang="eng">after-sales service</gloss>
+            <gloss xml:lang="pol">obsługa klienta</gloss>
+            <gloss xml:lang="pol">serwis posprzedażowy</gloss>
+        </sense>
+        <sense>
+            <pos>noun (common) (futsuumeishi)</pos>
+            <pos>noun or participle which takes the aux. verb suru</pos>
+            <pos>transitive verb</pos>
+            <field>computing</field>
+            <s_inf xml:lang="pol">dla funkcji, formatu itp.</s_inf>
+            <gloss xml:lang="eng">support (for a feature, format, etc.)</gloss>
+            <gloss xml:lang="pol">wsparcie</gloss>
+        </sense>
         <misc>
             <oldPolishJapaneseDictionary>
                 <entries id="39736" dictionaryEntryTypeList="WORD_NOUN" kana="サポート" romaji="sapooto" uniqueKey="-/サポート/1"/>
@@ -149449,7 +149972,8 @@
             <s_inf xml:lang="pol">ang: salad bowl</s_inf>
             <gloss xml:lang="eng">salad bowl</gloss>
             <gloss xml:lang="eng">chopped salad</gloss>
-            <gloss xml:lang="pol">salaterka (na sałatki)</gloss>
+            <gloss xml:lang="pol">miska do sałatek</gloss>
+            <gloss xml:lang="pol">pokrojona sałatka</gloss>
         </sense>
         <misc>
             <oldPolishJapaneseDictionary>
@@ -149634,6 +150158,7 @@
             <gloss xml:lang="eng">office worker</gloss>
             <gloss xml:lang="eng">company employee</gloss>
             <gloss xml:lang="eng">company man</gloss>
+            <gloss xml:lang="eng">salaried worker</gloss>
             <gloss xml:lang="eng">salaryman</gloss>
             <gloss xml:lang="pol">pracownik biura</gloss>
             <gloss xml:lang="pol">pracownik biurowy</gloss>
@@ -150918,6 +151443,11 @@
             <s_inf xml:lang="pol">ang: sandwich</s_inf>
             <gloss xml:lang="eng">sandwich</gloss>
             <gloss xml:lang="pol">kanapka</gloss>
+        </sense>
+        <sense>
+            <pos>noun (common) (futsuumeishi)</pos>
+            <gloss xml:lang="eng">being sandwiched between two things</gloss>
+            <gloss xml:lang="pol">znajdowanie się pomiędzy dwiema rzeczami</gloss>
         </sense>
         <misc>
             <oldPolishJapaneseDictionary>
@@ -152959,6 +153489,14 @@
             <gloss xml:lang="pol">siedzenie</gloss>
             <gloss xml:lang="pol">miejsce</gloss>
         </sense>
+        <sense>
+            <pos>noun (common) (futsuumeishi)</pos>
+            <field>sports</field>
+            <gloss xml:lang="eng">defensive position (in baseball, volleyball, etc.)</gloss>
+            <gloss xml:lang="eng">fielding position</gloss>
+            <gloss xml:lang="pol">pozycja obronna (w baseballu, siatkówce itp.)</gloss>
+            <gloss xml:lang="pol">pozycja w polu</gloss>
+        </sense>
         <misc>
             <oldPolishJapaneseDictionary>
                 <entries id="22911" dictionaryEntryTypeList="WORD_NOUN" kana="シート" romaji="shiito" uniqueKey="-/シート/1"/>
@@ -153480,15 +154018,32 @@
             <pos>noun (common) (futsuumeishi)</pos>
             <s_inf xml:lang="pol">ang: seal</s_inf>
             <gloss xml:lang="eng">seal</gloss>
-            <gloss xml:lang="pol">pieczęć</gloss>
-            <gloss xml:lang="pol">stempel</gloss>
+            <gloss xml:lang="eng">sticker</gloss>
+            <gloss xml:lang="eng">label</gloss>
+            <gloss xml:lang="eng">decal</gloss>
+            <gloss xml:lang="pol">plomba</gloss>
+            <gloss xml:lang="pol">naklejka</gloss>
+            <gloss xml:lang="pol">naklejka dekoracyjna</gloss>
+            <gloss xml:lang="pol">etykieta</gloss>
         </sense>
         <sense>
             <pos>noun (common) (futsuumeishi)</pos>
-            <s_inf xml:lang="pol">ang: sticker</s_inf>
-            <gloss xml:lang="eng">sticker</gloss>
-            <gloss xml:lang="pol">naklejka</gloss>
-            <gloss xml:lang="pol">nalepka</gloss>
+            <xref type="see" seq="1201710" xr="アザラシ">アザラシ</xref>
+            <s_inf xml:lang="pol">ang: seal</s_inf>
+            <gloss xml:lang="eng">seal (esp. earless seal)</gloss>
+            <gloss xml:lang="pol">foka</gloss>
+        </sense>
+        <sense>
+            <pos>noun (common) (futsuumeishi)</pos>
+            <misc>abbreviation</misc>
+            <gloss xml:lang="eng">seal skin</gloss>
+            <gloss xml:lang="pol">skóra foki</gloss>
+        </sense>
+        <sense>
+            <pos>noun (common) (futsuumeishi)</pos>
+            <s_inf xml:lang="pol">przymocowana do podstawy nart</s_inf>
+            <gloss xml:lang="eng">seal fur (attached to the base of skis)</gloss>
+            <gloss xml:lang="pol">futro foki</gloss>
         </sense>
         <misc>
             <oldPolishJapaneseDictionary>
@@ -154338,11 +154893,24 @@
         </r_ele>
         <sense>
             <pos>noun (common) (futsuumeishi)</pos>
+            <s_inf xml:lang="pol">ang: shell</s_inf>
+            <gloss xml:lang="eng">shell (e.g. of an egg)</gloss>
+            <gloss xml:lang="eng">seashell</gloss>
+            <gloss xml:lang="pol">skorupa (np. jajka)</gloss>
+            <gloss xml:lang="pol">muszla</gloss>
+        </sense>
+        <sense>
+            <pos>noun (common) (futsuumeishi)</pos>
+            <s_inf xml:lang="pol">ang: shell</s_inf>
+            <gloss xml:lang="eng">shell (racing boat)</gloss>
+            <gloss xml:lang="pol">wąska i długa łódka wyścigowa</gloss>
+        </sense>
+        <sense>
+            <pos>noun (common) (futsuumeishi)</pos>
             <field>computing</field>
             <s_inf xml:lang="pol">ang: shell</s_inf>
             <gloss xml:lang="eng">shell</gloss>
             <gloss xml:lang="pol">powłoka</gloss>
-            <gloss xml:lang="pol">skorupa</gloss>
         </sense>
         <misc>
             <oldPolishJapaneseDictionary>
@@ -155114,10 +155682,10 @@
         <lsource ls_wasei="y" xml:lang="eng">system kitchen</lsource>
         <sense>
             <pos>noun (common) (futsuumeishi)</pos>
-            <s_inf xml:lang="pol">ang: system kitchen</s_inf>
             <gloss xml:lang="eng">built-in kitchen</gloss>
             <gloss xml:lang="eng">integrated kitchen system</gloss>
-            <gloss xml:lang="pol">system kuchni</gloss>
+            <gloss xml:lang="pol">kuchnia wbudowana</gloss>
+            <gloss xml:lang="pol">zintegrowany system kuchenny</gloss>
         </sense>
         <misc>
             <oldPolishJapaneseDictionary>
@@ -156632,6 +157200,7 @@
             <s_inf xml:lang="pol">ang: civic trust</s_inf>
             <gloss xml:lang="eng">civic trust</gloss>
             <gloss xml:lang="pol">obywatelskie zaufanie</gloss>
+            <gloss xml:lang="pol">zaufanie obywatelskie</gloss>
         </sense>
         <misc>
             <oldPolishJapaneseDictionary>
@@ -156770,6 +157339,14 @@
             <gloss xml:lang="eng">gearshift</gloss>
             <gloss xml:lang="eng">changing gears</gloss>
             <gloss xml:lang="pol">zmiana biegów</gloss>
+        </sense>
+        <sense>
+            <pos>noun (common) (futsuumeishi)</pos>
+            <field>baseball</field>
+            <gloss xml:lang="eng">defensive shift</gloss>
+            <gloss xml:lang="eng">shift</gloss>
+            <gloss xml:lang="pol">zmiana defensywna</gloss>
+            <gloss xml:lang="pol">defensywna zmiana</gloss>
         </sense>
         <misc>
             <oldPolishJapaneseDictionary>
@@ -157405,10 +157982,10 @@
         <lsource xml:lang="ger">Schale</lsource>
         <sense>
             <pos>noun (common) (futsuumeishi)</pos>
-            <s_inf xml:lang="pol">np. szalka Petriego, niem: Schale</s_inf>
             <gloss xml:lang="eng">laboratory dish</gloss>
             <gloss xml:lang="eng">Petri dish</gloss>
-            <gloss xml:lang="pol">szalka</gloss>
+            <gloss xml:lang="pol">szalka laboratoryjna</gloss>
+            <gloss xml:lang="pol">szalka Petriego</gloss>
         </sense>
         <misc>
             <oldPolishJapaneseDictionary>
@@ -158482,14 +159059,28 @@
         </r_ele>
         <r_ele>
             <reb kana_type="KATAKANA" romaji="shiyan">シヤン</reb>
-            <re_inf>word containing irregular kana usage</re_inf>
+            <re_inf>search-only kana form</re_inf>
         </r_ele>
         <lsource xml:lang="ger">schön</lsource>
+        <info xml:lang="eng" inf_type="note">Meiji-period student slang</info>
+        <info xml:lang="pol" inf_type="note">studencki slang z okresu Meiji</info>
         <sense>
             <pos>adjectival nouns or quasi-adjectives (keiyodoshi)</pos>
             <pos>noun (common) (futsuumeishi)</pos>
+            <misc>slang</misc>
+            <misc>obsolete term</misc>
             <gloss xml:lang="eng">beautiful</gloss>
             <gloss xml:lang="pol">piękny</gloss>
+            <gloss xml:lang="pol">piękno</gloss>
+        </sense>
+        <sense>
+            <pos>noun (common) (futsuumeishi)</pos>
+            <xref type="see" seq="2715330" xr="ウンシャン">ウンシャン</xref>
+            <misc>slang</misc>
+            <misc>obsolete term</misc>
+            <gloss xml:lang="eng">beautiful woman</gloss>
+            <gloss xml:lang="eng">beauty</gloss>
+            <gloss xml:lang="pol">piękna kobieta</gloss>
             <gloss xml:lang="pol">piękno</gloss>
         </sense>
         <misc>
@@ -158677,12 +159268,17 @@
         </r_ele>
         <sense>
             <pos>noun (common) (futsuumeishi)</pos>
+            <s_inf xml:lang="pol">do mycia włosów, ang: shampoo</s_inf>
+            <gloss xml:lang="eng">shampoo (for washing hair)</gloss>
+            <gloss xml:lang="pol">szampon</gloss>
+        </sense>
+        <sense>
+            <pos>noun (common) (futsuumeishi)</pos>
             <pos>noun or participle which takes the aux. verb suru</pos>
             <pos>intransitive verb</pos>
             <pos>transitive verb</pos>
-            <s_inf xml:lang="pol">ang: shampoo</s_inf>
-            <gloss xml:lang="eng">shampoo</gloss>
-            <gloss xml:lang="pol">szampon</gloss>
+            <gloss xml:lang="eng">shampooing (one's hair)</gloss>
+            <gloss xml:lang="pol">myci włosów</gloss>
         </sense>
         <misc>
             <oldPolishJapaneseDictionary>
@@ -159463,6 +160059,7 @@
             <gloss xml:lang="eng">show girl</gloss>
             <gloss xml:lang="eng">showgirl</gloss>
             <gloss xml:lang="pol">show girl</gloss>
+            <gloss xml:lang="pol">showgirl</gloss>
         </sense>
         <misc>
             <oldPolishJapaneseDictionary>
@@ -161431,7 +162028,7 @@
             <pos>noun (common) (futsuumeishi)</pos>
             <s_inf xml:lang="pol">ang: cylinder oil</s_inf>
             <gloss xml:lang="eng">cylinder oil</gloss>
-            <gloss xml:lang="pol">olej cylindrowy</gloss>
+            <gloss xml:lang="pol">olej do cylindrów</gloss>
         </sense>
         <misc>
             <oldPolishJapaneseDictionary>
@@ -164041,9 +164638,9 @@
         <sense>
             <pos>noun (common) (futsuumeishi)</pos>
             <xref type="see" seq="1316250" xk="時差ぼけ" xr="じさぼけ">時差ぼけ(じさぼけ)</xref>
-            <s_inf xml:lang="pol">ang: jet-lag</s_inf>
+            <s_inf xml:lang="pol">złe samopoczucie z powodu różnicy między strefami czasowymi</s_inf>
             <gloss xml:lang="eng">jet lag</gloss>
-            <gloss xml:lang="pol">złe samopoczucie z powodu różnicy między strefami czasowymi</gloss>
+            <gloss xml:lang="pol">jet lag</gloss>
         </sense>
         <misc>
             <oldPolishJapaneseDictionary>
@@ -166666,9 +167263,9 @@
         <lsource ls_wasei="y" xml:lang="eng">Japanese smile</lsource>
         <sense>
             <pos>noun (common) (futsuumeishi)</pos>
-            <s_inf xml:lang="pol">ang: Japanese smile</s_inf>
+            <s_inf xml:lang="pol">jako cecha charakterystyczna kultury japońskiej</s_inf>
             <gloss xml:lang="eng">smiling in an embarrassing or uncomfortable situation (as a trait of Japanese culture)</gloss>
-            <gloss xml:lang="pol">japoński uśmiech</gloss>
+            <gloss xml:lang="pol">uśmiechanie się w krępującej lub niezręcznej sytuacji</gloss>
         </sense>
         <misc>
             <oldPolishJapaneseDictionary>
@@ -170926,10 +171523,17 @@
         </r_ele>
         <sense>
             <pos>noun (common) (futsuumeishi)</pos>
+            <field>clothing</field>
             <s_inf xml:lang="pol">ang: skirt</s_inf>
             <gloss xml:lang="eng">skirt</gloss>
             <gloss xml:lang="pol">spódniczka</gloss>
             <gloss xml:lang="pol">spódnica</gloss>
+        </sense>
+        <sense>
+            <pos>noun (common) (futsuumeishi)</pos>
+            <s_inf xml:lang="pol">element ochronny lub dekoracyjny umieszczony pod pojazdem, ang: skirt</s_inf>
+            <gloss xml:lang="eng">skirt (protective or decorative covering below a vehicle)</gloss>
+            <gloss xml:lang="pol">osłona</gloss>
         </sense>
         <misc>
             <oldPolishJapaneseDictionary>
@@ -172671,7 +173275,6 @@
         <sense>
             <pos>noun (common) (futsuumeishi)</pos>
             <misc>rare term</misc>
-            <s_inf xml:lang="pol">mało znane słowo, ang: skin lady</s_inf>
             <gloss xml:lang="eng">door-to-door condom sales-lady</gloss>
             <gloss xml:lang="pol">kobieta chodząca od drzwi do drzwi i sprzedająca prezerwatywy</gloss>
         </sense>
@@ -172738,6 +173341,11 @@
             <gloss xml:lang="eng">(news) scoop</gloss>
             <gloss xml:lang="pol">sensacyjny materiał</gloss>
             <gloss xml:lang="pol">sensacyjny nius</gloss>
+        </sense>
+        <sense>
+            <pos>noun (common) (futsuumeishi)</pos>
+            <gloss xml:lang="eng">(ice cream) scoop</gloss>
+            <gloss xml:lang="pol">łyżka do lodów</gloss>
         </sense>
         <misc>
             <oldPolishJapaneseDictionary>
@@ -173438,16 +174046,52 @@
         </r_ele>
         <sense>
             <pos>noun (common) (futsuumeishi)</pos>
-            <pos>noun or participle which takes the aux. verb suru</pos>
-            <s_inf xml:lang="pol">ang: scramble</s_inf>
-            <gloss xml:lang="eng">scramble</gloss>
-            <gloss xml:lang="pol">podrywanie samolotu wojskowego podczas sytuacji awaryjnej</gloss>
+            <s_inf xml:lang="pol">szczególnie samolotu myśliwskiego, ang: scramble</s_inf>
+            <gloss xml:lang="eng">scramble (esp. of fighter aircraft)</gloss>
+            <gloss xml:lang="eng">emergency dispatch</gloss>
+            <gloss xml:lang="pol">poderwanie samolotu podczas sytuacji awaryjnej</gloss>
+        </sense>
+        <sense>
+            <pos>noun (common) (futsuumeishi)</pos>
+            <gloss xml:lang="eng">scrambling (a signal or data)</gloss>
+            <gloss xml:lang="pol">szyfrowanie (sygnału lub danych)</gloss>
+        </sense>
+        <sense>
+            <pos>noun (common) (futsuumeishi)</pos>
+            <xref type="see" seq="1964970" xk="スクランブル交差点">スクランブル交差点</xref>
+            <misc>abbreviation</misc>
+            <s_inf xml:lang="pol">skrzyżowanie umożliwiające pieszym jednoczesne przechodzenie w dowolnym kierunku</s_inf>
+            <gloss xml:lang="eng">pedestrian scramble</gloss>
+            <gloss xml:lang="eng">scramble crossing</gloss>
+            <gloss xml:lang="pol">przejście dla pieszych w kształcie litery X</gloss>
+        </sense>
+        <sense>
+            <pos>noun (common) (futsuumeishi)</pos>
+            <xref type="see" seq="1068510" xr="スクランブルエッグ">スクランブルエッグ</xref>
+            <misc>abbreviation</misc>
+            <gloss xml:lang="eng">scrambled eggs</gloss>
+            <gloss xml:lang="pol">jajecznica</gloss>
+        </sense>
+        <sense>
+            <pos>noun (common) (futsuumeishi)</pos>
+            <field>sports</field>
+            <gloss xml:lang="eng">scramble (by a quarterback)</gloss>
+            <gloss xml:lang="pol">bieg z piłką wykonane przez rozgrywającego</gloss>
+        </sense>
+        <sense>
+            <pos>noun (common) (futsuumeishi)</pos>
+            <xref type="see" seq="1068530" xr="スクランブルレース">スクランブルレース</xref>
+            <field>sports</field>
+            <misc>abbreviation</misc>
+            <s_inf xml:lang="pol">wyścigi motocyklowe w trudnym terenie</s_inf>
+            <gloss xml:lang="eng">motorcycle scramble</gloss>
+            <gloss xml:lang="eng">motocross race</gloss>
+            <gloss xml:lang="pol">motokros</gloss>
         </sense>
         <misc>
             <oldPolishJapaneseDictionary>
                 <entries id="45480" dictionaryEntryTypeList="WORD_NOUN" kana="スクランブル" romaji="sukuranburu" uniqueKey="-/スクランブル/1"/>
                 <attributeList type="COMMON_WORD"/>
-                <attributeList type="SURU_VERB"/>
                 <attributeList type="PRIORITY" value="101"/>
                 <groupsList>OTHER</groupsList>
             </oldPolishJapaneseDictionary>
@@ -173595,13 +174239,14 @@
             <s_inf xml:lang="pol">ang: screentone</s_inf>
             <gloss xml:lang="eng">screentone</gloss>
             <gloss xml:lang="eng">adhesive mechanical tint</gloss>
-            <gloss xml:lang="pol">???</gloss>
+            <gloss xml:lang="pol">warstwa tekstur</gloss>
+            <gloss xml:lang="pol">cieniowania na rysunkach</gloss>
         </sense>
         <misc>
             <oldPolishJapaneseDictionary>
                 <entries id="98588" dictionaryEntryTypeList="WORD_NOUN" kana="スクリーントーン" romaji="sukuriin toon" uniqueKey="-/スクリーントーン/1"/>
                 <entries id="98605" dictionaryEntryTypeList="WORD_NOUN" kana="スクリーン・トーン" romaji="sukuriin toon" uniqueKey="-/スクリーン・トーン/1"/>
-                <attributeList type="PRIORITY" value="999"/>
+                <attributeList type="PRIORITY" value="255"/>
                 <groupsList>OTHER</groupsList>
             </oldPolishJapaneseDictionary>
         </misc>
@@ -174599,6 +175244,7 @@
             <gloss xml:lang="eng">leader of a female gang</gloss>
             <gloss xml:lang="eng">leader of a group of delinquent girls</gloss>
             <gloss xml:lang="pol">przywódczyni kobiecego gangu</gloss>
+            <gloss xml:lang="pol">liderka grupy przestępczyń</gloss>
         </sense>
         <misc>
             <oldPolishJapaneseDictionary>
@@ -175792,8 +176438,22 @@
         <sense>
             <pos>noun (common) (futsuumeishi)</pos>
             <s_inf xml:lang="pol">ang: stylist</s_inf>
-            <gloss xml:lang="eng">stylist</gloss>
-            <gloss xml:lang="pol">stylista</gloss>
+            <gloss xml:lang="eng">fashion stylist</gloss>
+            <gloss xml:lang="pol">stylista mody</gloss>
+        </sense>
+        <sense>
+            <pos>noun (common) (futsuumeishi)</pos>
+            <s_inf xml:lang="pol">ang: stylist</s_inf>
+            <gloss xml:lang="eng">stylish dresser</gloss>
+            <gloss xml:lang="eng">fashion-conscious person</gloss>
+            <gloss xml:lang="pol">osoba modna i stylowa</gloss>
+            <gloss xml:lang="pol">osoba dbająca o modę</gloss>
+        </sense>
+        <sense>
+            <pos>noun (common) (futsuumeishi)</pos>
+            <s_inf xml:lang="pol">ang: stylist</s_inf>
+            <gloss xml:lang="eng">literary stylist</gloss>
+            <gloss xml:lang="pol">stylista literacki</gloss>
         </sense>
         <misc>
             <oldPolishJapaneseDictionary>
@@ -177081,6 +177741,7 @@
             <s_inf xml:lang="pol">ang: steam iron</s_inf>
             <gloss xml:lang="eng">steam iron</gloss>
             <gloss xml:lang="pol">żelazko z nawilżaczem</gloss>
+            <gloss xml:lang="pol">żelazko ze spryskiwaczem</gloss>
         </sense>
         <misc>
             <oldPolishJapaneseDictionary>
@@ -177220,15 +177881,24 @@
         </r_ele>
         <sense>
             <pos>noun (common) (futsuumeishi)</pos>
+            <pos>noun or verb acting prenominally</pos>
             <xref type="see" seq="1282680" sno="1" xk="鋼">鋼[1]</xref>
             <s_inf xml:lang="pol">ang: steel</s_inf>
             <gloss xml:lang="eng">steel</gloss>
             <gloss xml:lang="pol">stal</gloss>
         </sense>
+        <sense>
+            <pos>noun (common) (futsuumeishi)</pos>
+            <xref type="see" seq="1070140" xr="スチールギター">スチールギター</xref>
+            <misc>abbreviation</misc>
+            <gloss xml:lang="eng">steel guitar</gloss>
+            <gloss xml:lang="pol">stalowa gitara</gloss>
+            <gloss xml:lang="pol">gitara hawajska</gloss>
+        </sense>
         <misc>
             <oldPolishJapaneseDictionary>
-                <entries id="40071" dictionaryEntryTypeList="WORD_NOUN" kana="スチール" romaji="suchiiru" uniqueKey="-/スチール/1"/>
-                <entries id="251007" dictionaryEntryTypeList="WORD_NOUN" kana="スティール" romaji="sutiiru" uniqueKey="-/スティール/2"/>
+                <entries id="40071" dictionaryEntryTypeList="WORD_NOUN,WORD_ADJECTIVE_F" kana="スチール" romaji="suchiiru" uniqueKey="-/スチール/1"/>
+                <entries id="251007" dictionaryEntryTypeList="WORD_NOUN,WORD_ADJECTIVE_F" kana="スティール" romaji="sutiiru" uniqueKey="-/スティール/2"/>
                 <attributeList type="COMMON_WORD"/>
                 <attributeList type="PRIORITY" value="101"/>
                 <groupsList>OTHER</groupsList>
@@ -178073,7 +178743,7 @@
         </r_ele>
         <sense>
             <pos>noun (common) (futsuumeishi)</pos>
-            <xref type="see" seq="1356620" xk="杖" xr="つえ">杖(つえ)</xref>
+            <xref type="see" seq="1356620" sno="1" xk="杖" xr="つえ">杖(つえ)[1]</xref>
             <s_inf xml:lang="pol">ang: stick</s_inf>
             <gloss xml:lang="eng">(walking) stick</gloss>
             <gloss xml:lang="eng">cane</gloss>
@@ -179283,13 +179953,13 @@
             <pos>noun (common) (futsuumeishi)</pos>
             <s_inf xml:lang="pol">ang: stock car race</s_inf>
             <gloss xml:lang="eng">stock car race</gloss>
-            <gloss xml:lang="pol">???</gloss>
+            <gloss xml:lang="pol">wyścig samochodów seryjnych</gloss>
         </sense>
         <misc>
             <oldPolishJapaneseDictionary>
                 <entries id="73911" dictionaryEntryTypeList="WORD_NOUN" kana="ストックカーレース" romaji="sutokku kaa reesu" uniqueKey="-/ストックカーレース/1"/>
                 <entries id="73947" dictionaryEntryTypeList="WORD_NOUN" kana="ストック・カー・レース" romaji="sutokku kaa reesu" uniqueKey="-/ストック・カー・レース/1"/>
-                <attributeList type="PRIORITY" value="999"/>
+                <attributeList type="PRIORITY" value="255"/>
                 <groupsList>OTHER</groupsList>
             </oldPolishJapaneseDictionary>
         </misc>
@@ -180357,9 +181027,25 @@
         </r_ele>
         <sense>
             <pos>noun (common) (futsuumeishi)</pos>
-            <gloss xml:lang="eng">stress</gloss>
-            <gloss xml:lang="pol">stres</gloss>
+            <gloss xml:lang="eng">stress (mental or physical)</gloss>
+            <gloss xml:lang="eng">strain</gloss>
+            <gloss xml:lang="pol">stres (psychiczny lub fizyczny)</gloss>
             <gloss xml:lang="pol">napięcie</gloss>
+            <gloss xml:lang="pol">obciążenie</gloss>
+        </sense>
+        <sense>
+            <pos>noun (common) (futsuumeishi)</pos>
+            <field>linguistics</field>
+            <s_inf xml:lang="pol">w wymowie</s_inf>
+            <gloss xml:lang="eng">stress (in pronunciation)</gloss>
+            <gloss xml:lang="eng">emphasis</gloss>
+            <gloss xml:lang="pol">akcent</gloss>
+        </sense>
+        <sense>
+            <pos>noun (common) (futsuumeishi)</pos>
+            <field>physics</field>
+            <gloss xml:lang="eng">mechanical stress</gloss>
+            <gloss xml:lang="pol">obciążenie mechaniczne</gloss>
         </sense>
         <misc>
             <oldPolishJapaneseDictionary>
@@ -180510,6 +181196,18 @@
             <s_inf xml:lang="pol">np. pędzlem, podczas pływania i etc, ang: stroke</s_inf>
             <gloss xml:lang="eng">stroke (of a racket, in swimming, etc.)</gloss>
             <gloss xml:lang="pol">pociągnięcie</gloss>
+        </sense>
+        <sense>
+            <pos>noun (common) (futsuumeishi)</pos>
+            <field>mechanical engineering</field>
+            <s_inf xml:lang="pol">np. tłoka, ang: stroke</s_inf>
+            <gloss xml:lang="eng">stroke (of a piston, etc.)</gloss>
+            <gloss xml:lang="pol">stok</gloss>
+        </sense>
+        <sense>
+            <pos>noun (common) (futsuumeishi)</pos>
+            <gloss xml:lang="eng">keystroke</gloss>
+            <gloss xml:lang="pol">przyciśnięcie klawisza</gloss>
         </sense>
         <misc>
             <oldPolishJapaneseDictionary>
@@ -182107,9 +182805,25 @@
         </r_ele>
         <sense>
             <pos>noun (common) (futsuumeishi)</pos>
-            <s_inf xml:lang="pol">ang: speaker</s_inf>
-            <gloss xml:lang="eng">speaker</gloss>
+            <s_inf xml:lang="pol">sprzęt audio, ang: speaker</s_inf>
+            <gloss xml:lang="eng">loudspeaker</gloss>
+            <gloss xml:lang="eng">speaker (audio equipment)</gloss>
             <gloss xml:lang="pol">głośnik</gloss>
+        </sense>
+        <sense>
+            <pos>noun (common) (futsuumeishi)</pos>
+            <s_inf xml:lang="pol">ang: speaker</s_inf>
+            <gloss xml:lang="eng">speaker (at a lecture, symposium, etc.)</gloss>
+            <gloss xml:lang="eng">presenter</gloss>
+            <gloss xml:lang="pol">prelegent (podczas wykładu, sympozjum itp.)</gloss>
+            <gloss xml:lang="pol">prowadzący</gloss>
+        </sense>
+        <sense>
+            <pos>noun (common) (futsuumeishi)</pos>
+            <misc>colloquial</misc>
+            <gloss xml:lang="eng">gossip</gloss>
+            <gloss xml:lang="eng">rumormonger</gloss>
+            <gloss xml:lang="pol">plotkarz</gloss>
         </sense>
         <misc>
             <oldPolishJapaneseDictionary>
@@ -182261,6 +182975,13 @@
             <gloss xml:lang="eng">speed</gloss>
             <gloss xml:lang="pol">prędkość</gloss>
             <gloss xml:lang="pol">szybkość</gloss>
+        </sense>
+        <sense>
+            <pos>noun (common) (futsuumeishi)</pos>
+            <misc>slang</misc>
+            <s_inf xml:lang="pol">amfetamina lub metamfetamina</s_inf>
+            <gloss xml:lang="eng">speed (amphetamine or methamphetamine)</gloss>
+            <gloss xml:lang="pol">speed</gloss>
         </sense>
         <misc>
             <oldPolishJapaneseDictionary>
@@ -189476,6 +190197,7 @@
             <gloss xml:lang="eng">sorting</gloss>
             <gloss xml:lang="eng">categorization</gloss>
             <gloss xml:lang="pol">sortowanie</gloss>
+            <gloss xml:lang="pol">kategoryzacja</gloss>
         </sense>
         <misc>
             <oldPolishJapaneseDictionary>
@@ -190361,8 +191083,25 @@
         </r_ele>
         <sense>
             <pos>noun (common) (futsuumeishi)</pos>
-            <gloss xml:lang="eng">terminal</gloss>
-            <gloss xml:lang="pol">terminał</gloss>
+            <gloss xml:lang="eng">terminal (rail, bus, air, etc.)</gloss>
+            <gloss xml:lang="eng">terminus</gloss>
+            <gloss xml:lang="pol">terminal (np. lotniczy)</gloss>
+            <gloss xml:lang="pol">przystanek (np. kolejowy, autobusowy, itp.)</gloss>
+            <gloss xml:lang="pol">końcowa stacja</gloss>
+        </sense>
+        <sense>
+            <pos>noun (common) (futsuumeishi)</pos>
+            <field>electricity, elec. eng.</field>
+            <s_inf xml:lang="pol">np. baterii, obwodu</s_inf>
+            <gloss xml:lang="eng">terminal (of a battery, circuit, etc.)</gloss>
+            <gloss xml:lang="pol">końcówka</gloss>
+            <gloss xml:lang="pol">zacisk</gloss>
+        </sense>
+        <sense>
+            <pos>noun (common) (futsuumeishi)</pos>
+            <field>computing</field>
+            <gloss xml:lang="eng">computer terminal</gloss>
+            <gloss xml:lang="pol">terminal komputerowy</gloss>
         </sense>
         <misc>
             <oldPolishJapaneseDictionary>
@@ -190706,7 +191445,33 @@
         <sense>
             <pos>noun (common) (futsuumeishi)</pos>
             <s_inf xml:lang="pol">ang: title</s_inf>
-            <gloss xml:lang="eng">title</gloss>
+            <gloss xml:lang="eng">title (of a book, film, etc.)</gloss>
+            <gloss xml:lang="eng">heading</gloss>
+            <gloss xml:lang="pol">tytuł (np. książki, filmu i etc)</gloss>
+            <gloss xml:lang="pol">nagłówek</gloss>
+        </sense>
+        <sense>
+            <pos>noun (common) (futsuumeishi)</pos>
+            <s_inf xml:lang="pol">ang: title</s_inf>
+            <gloss xml:lang="eng">title (of rank or office)</gloss>
+            <gloss xml:lang="pol">tytuł (stanowiska lub stopnia)</gloss>
+        </sense>
+        <sense>
+            <pos>noun (common) (futsuumeishi)</pos>
+            <gloss xml:lang="eng">championship title</gloss>
+            <gloss xml:lang="pol">tytuł mistrzowski</gloss>
+        </sense>
+        <sense>
+            <pos>noun (common) (futsuumeishi)</pos>
+            <gloss xml:lang="eng">screen titles (in film or television)</gloss>
+            <gloss xml:lang="eng">credits</gloss>
+            <gloss xml:lang="pol">napisy na ekranie (w filmie lub telewizji)</gloss>
+            <gloss xml:lang="pol">napisy końcowe</gloss>
+        </sense>
+        <sense>
+            <pos>noun (common) (futsuumeishi)</pos>
+            <s_inf xml:lang="pol">opublikowanego lub wydanego dzieła</s_inf>
+            <gloss xml:lang="eng">title (published or released work)</gloss>
             <gloss xml:lang="pol">tytuł</gloss>
         </sense>
         <misc>
@@ -191023,10 +191788,11 @@
         </r_ele>
         <sense>
             <pos>noun (common) (futsuumeishi)</pos>
-            <s_inf xml:lang="pol">ang: time-card</s_inf>
+            <s_inf xml:lang="pol">ang: time card</s_inf>
             <gloss xml:lang="eng">time card</gloss>
             <gloss xml:lang="eng">time sheet</gloss>
-            <gloss xml:lang="pol">karta kontrolna pracownika</gloss>
+            <gloss xml:lang="pol">karta ewidencji czasu pracy</gloss>
+            <gloss xml:lang="pol">arkusz ewidencji czasu pracy</gloss>
         </sense>
         <misc>
             <oldPolishJapaneseDictionary>
@@ -193487,12 +194253,28 @@
         </r_ele>
         <sense>
             <pos>noun (common) (futsuumeishi)</pos>
+            <s_inf xml:lang="pol">ang: dash</s_inf>
+            <gloss xml:lang="eng">dash</gloss>
+            <gloss xml:lang="eng">space</gloss>
+            <gloss xml:lang="pol">myślnik</gloss>
+        </sense>
+        <sense>
+            <pos>noun (common) (futsuumeishi)</pos>
+            <xref type="see" seq="2493580" sno="2" xr="プライム">プライム[2]</xref>
+            <field>mathematics</field>
+            <gloss xml:lang="eng">prime symbol (')</gloss>
+            <gloss xml:lang="pol">apostrof</gloss>
+            <gloss xml:lang="pol">znak apostrofa (')</gloss>
+        </sense>
+        <sense>
+            <pos>noun (common) (futsuumeishi)</pos>
             <pos>noun or participle which takes the aux. verb suru</pos>
             <s_inf xml:lang="pol">ang: dash</s_inf>
             <gloss xml:lang="eng">dash</gloss>
+            <gloss xml:lang="eng">rapid movement</gloss>
             <gloss xml:lang="pol">pędzenie</gloss>
-            <gloss xml:lang="pol">rzucenie się (np. do ucieczki)</gloss>
-            <gloss xml:lang="pol">ciśnięcie</gloss>
+            <gloss xml:lang="pol">gwałtowny ruch</gloss>
+            <gloss xml:lang="pol">???</gloss>
         </sense>
         <misc>
             <oldPolishJapaneseDictionary>
@@ -196059,24 +196841,71 @@
     <entry>
         <ent_seq>1077960</ent_seq>
         <r_ele>
-            <reb kana_type="KATAKANA" romaji="chaneru">チャネル</reb>
-            <re_pri>gai1</re_pri>
-        </r_ele>
-        <r_ele>
             <reb kana_type="KATAKANA" romaji="channeru">チャンネル</reb>
             <re_pri>gai1</re_pri>
             <re_pri>ichi1</re_pri>
         </r_ele>
+        <r_ele>
+            <reb kana_type="KATAKANA" romaji="chaneru">チャネル</reb>
+            <re_pri>gai1</re_pri>
+        </r_ele>
+        <sense>
+            <pos>noun (common) (futsuumeishi)</pos>
+            <s_inf xml:lang="pol">np. telewizyjny, radiowy i etc, ang: channel</s_inf>
+            <gloss xml:lang="eng">broadcast channel (on television, radio, etc.)</gloss>
+            <gloss xml:lang="pol">kanał</gloss>
+        </sense>
+        <sense>
+            <pos>noun (common) (futsuumeishi)</pos>
+            <s_inf xml:lang="pol">w telewizorze</s_inf>
+            <gloss xml:lang="eng">channel selector (on a television)</gloss>
+            <gloss xml:lang="pol">przełącznik kanałów</gloss>
+        </sense>
         <sense>
             <pos>noun (common) (futsuumeishi)</pos>
             <s_inf xml:lang="pol">ang: channel</s_inf>
-            <gloss xml:lang="eng">channel</gloss>
+            <gloss xml:lang="eng">channel (of communication, distribution, etc.)</gloss>
+            <gloss xml:lang="eng">route</gloss>
+            <gloss xml:lang="pol">kanał (komunikacyjny, dystrybucyjny itp.)</gloss>
+            <gloss xml:lang="pol">trasa</gloss>
+        </sense>
+        <sense>
+            <pos>noun (common) (futsuumeishi)</pos>
+            <field>electricity, elec. eng.</field>
+            <s_inf xml:lang="pol">dla dźwięku, danych i etc, ang: channel</s_inf>
+            <gloss xml:lang="eng">channel (for sound, data, etc.)</gloss>
+            <gloss xml:lang="pol">kanał</gloss>
+        </sense>
+        <sense>
+            <pos>noun (common) (futsuumeishi)</pos>
+            <s_inf xml:lang="pol">na platformie do udostępniania filmów, ang: channel</s_inf>
+            <gloss xml:lang="eng">channel (on a video-sharing platform)</gloss>
+            <gloss xml:lang="pol">kanał</gloss>
+        </sense>
+        <sense>
+            <pos>noun (common) (futsuumeishi)</pos>
+            <gloss xml:lang="eng">waterway</gloss>
+            <gloss xml:lang="eng">strait</gloss>
+            <gloss xml:lang="pol">droga wodna</gloss>
+            <gloss xml:lang="pol">cieśnina</gloss>
+        </sense>
+        <sense>
+            <pos>noun (common) (futsuumeishi)</pos>
+            <field>biology</field>
+            <gloss xml:lang="eng">membrane channel</gloss>
+            <gloss xml:lang="pol">kanał błonowy</gloss>
+        </sense>
+        <sense>
+            <pos>noun (common) (futsuumeishi)</pos>
+            <field>electricity, elec. eng.</field>
+            <s_inf xml:lang="pol">w tranzystorze polowym, ang: channel</s_inf>
+            <gloss xml:lang="eng">channel (in a field-effect transistor)</gloss>
             <gloss xml:lang="pol">kanał</gloss>
         </sense>
         <misc>
             <oldPolishJapaneseDictionary>
-                <entries id="17751" dictionaryEntryTypeList="WORD_NOUN" kana="チャネル" romaji="chaneru" uniqueKey="-/チャネル/1"/>
                 <entries id="32741" dictionaryEntryTypeList="WORD_NOUN" kana="チャンネル" romaji="channeru" uniqueKey="-/チャンネル/1"/>
+                <entries id="17751" dictionaryEntryTypeList="WORD_NOUN" kana="チャネル" romaji="chaneru" uniqueKey="-/チャネル/1"/>
                 <attributeList type="COMMON_WORD"/>
                 <attributeList type="PRIORITY" value="101"/>
                 <groupsList>OTHER</groupsList>
@@ -196738,9 +197567,32 @@
         </r_ele>
         <sense>
             <pos>noun (common) (futsuumeishi)</pos>
+            <s_inf xml:lang="pol">ang chopper</s_inf>
+            <gloss xml:lang="eng">food chopper</gloss>
+            <gloss xml:lang="eng">meat cleaver</gloss>
+            <gloss xml:lang="pol">siekacz</gloss>
+            <gloss xml:lang="pol">rozdrabniacz</gloss>
+            <gloss xml:lang="pol">tasak do mięsa</gloss>
+        </sense>
+        <sense>
+            <pos>noun (common) (futsuumeishi)</pos>
             <s_inf xml:lang="pol">rodzaj motocykla</s_inf>
-            <gloss xml:lang="eng">chopper</gloss>
+            <gloss xml:lang="eng">chopper (customized motorcycle)</gloss>
             <gloss xml:lang="pol">chopper</gloss>
+        </sense>
+        <sense>
+            <pos>noun (common) (futsuumeishi)</pos>
+            <field>electronics</field>
+            <s_inf xml:lang="pol">ang chopper</s_inf>
+            <gloss xml:lang="eng">chopper (circuit)</gloss>
+            <gloss xml:lang="pol">przerywacz obwodu</gloss>
+        </sense>
+        <sense>
+            <pos>noun (common) (futsuumeishi)</pos>
+            <field>archeology</field>
+            <s_inf xml:lang="pol">kamienne narzędzie, ang chopper</s_inf>
+            <gloss xml:lang="eng">chopper (stone tool)</gloss>
+            <gloss xml:lang="pol">topór</gloss>
         </sense>
         <misc>
             <oldPolishJapaneseDictionary>
@@ -197413,8 +198265,22 @@
             <pos>noun (common) (futsuumeishi)</pos>
             <s_inf xml:lang="pol">ang: table</s_inf>
             <gloss xml:lang="eng">table</gloss>
+            <gloss xml:lang="eng">stand</gloss>
             <gloss xml:lang="pol">stół</gloss>
             <gloss xml:lang="pol">stolik</gloss>
+            <gloss xml:lang="pol">stojak</gloss>
+        </sense>
+        <sense>
+            <pos>noun (common) (futsuumeishi)</pos>
+            <s_inf xml:lang="pol">np. wykresów, danych i etc, ang: table</s_inf>
+            <gloss xml:lang="eng">table (of figures, data, etc.)</gloss>
+            <gloss xml:lang="eng">chart</gloss>
+            <gloss xml:lang="pol">tabela</gloss>
+        </sense>
+        <sense>
+            <pos>noun (common) (futsuumeishi)</pos>
+            <gloss xml:lang="eng">negotiating table</gloss>
+            <gloss xml:lang="pol">stół negocjacyjny</gloss>
         </sense>
         <misc>
             <oldPolishJapaneseDictionary>
@@ -199586,6 +200452,7 @@
             <s_inf xml:lang="pol">ang: technology art</s_inf>
             <gloss xml:lang="eng">technology art</gloss>
             <gloss xml:lang="pol">technologiczna sztuka</gloss>
+            <gloss xml:lang="pol">sztuka technologiczna</gloss>
         </sense>
         <misc>
             <oldPolishJapaneseDictionary>
@@ -202364,15 +203231,15 @@
             <pos>noun (common) (futsuumeishi)</pos>
             <misc>rare term</misc>
             <s_inf xml:lang="eng">orig. テンション民族, a pun on 天孫民族</s_inf>
-            <s_inf xml:lang="pol">ang: tension people</s_inf>
+            <s_inf xml:lang="pol">pierwotnie テンション民族, gra słów od 天孫民族</s_inf>
             <gloss xml:lang="eng">tense race of people (i.e. the Japanese)</gloss>
-            <gloss xml:lang="pol">ludzie między którymi jest napięcie</gloss>
+            <gloss xml:lang="pol">???</gloss>
         </sense>
         <misc>
             <oldPolishJapaneseDictionary>
                 <entries id="170763" dictionaryEntryTypeList="WORD_NOUN" kana="テンションピープル" romaji="tenshon piipuru" uniqueKey="-/テンションピープル/1"/>
                 <entries id="170817" dictionaryEntryTypeList="WORD_NOUN" kana="テンション・ピープル" romaji="tenshon piipuru" uniqueKey="-/テンション・ピープル/1"/>
-                <attributeList type="PRIORITY" value="255"/>
+                <attributeList type="PRIORITY" value="999"/>
                 <groupsList>OTHER</groupsList>
             </oldPolishJapaneseDictionary>
         </misc>
@@ -202520,9 +203387,9 @@
         </r_ele>
         <sense>
             <pos>noun (common) (futsuumeishi)</pos>
+            <s_inf xml:lang="pol">np. 99.99999999%</s_inf>
             <gloss xml:lang="eng">ten nines (i.e. 99.99999999%)</gloss>
             <gloss xml:lang="pol">dziesięć dziewiątek</gloss>
-            <gloss xml:lang="pol">99.99999999%</gloss>
         </sense>
         <misc>
             <oldPolishJapaneseDictionary>
@@ -203397,8 +204264,8 @@
             <s_inf xml:lang="pol">ang: date spot</s_inf>
             <gloss xml:lang="eng">date spot</gloss>
             <gloss xml:lang="eng">dating spot</gloss>
-            <gloss xml:lang="pol">miejsce randki</gloss>
             <gloss xml:lang="pol">miejsce na randkę</gloss>
+            <gloss xml:lang="pol">miejsce spotkań</gloss>
         </sense>
         <misc>
             <oldPolishJapaneseDictionary>
@@ -209944,9 +210811,9 @@
         </r_ele>
         <sense>
             <pos>noun (common) (futsuumeishi)</pos>
-            <s_inf xml:lang="pol">ang: tokay</s_inf>
+            <s_inf xml:lang="pol">rodzaj małego gekona</s_inf>
             <gloss xml:lang="eng">Tokay</gloss>
-            <gloss xml:lang="pol">rodzaj małego gekona</gloss>
+            <gloss xml:lang="pol">Tokay</gloss>
         </sense>
         <misc>
             <oldPolishJapaneseDictionary>
@@ -210614,10 +211481,36 @@
         </r_ele>
         <sense>
             <pos>noun (common) (futsuumeishi)</pos>
+            <xref type="see" seq="1183960" xk="音調">音調</xref>
+            <field>music</field>
             <s_inf xml:lang="pol">ang: tone</s_inf>
             <gloss xml:lang="eng">tone</gloss>
             <gloss xml:lang="pol">ton</gloss>
+            <gloss xml:lang="pol">barwa dźwięku</gloss>
+        </sense>
+        <sense>
+            <pos>noun (common) (futsuumeishi)</pos>
+            <xref type="see" seq="1357860" xk="色調">色調</xref>
+            <s_inf xml:lang="pol">ang: tone</s_inf>
+            <gloss xml:lang="eng">tone (color)</gloss>
             <gloss xml:lang="pol">odcień</gloss>
+        </sense>
+        <sense>
+            <pos>noun (common) (futsuumeishi)</pos>
+            <xref type="see" seq="1477570" xk="発信音">発信音</xref>
+            <gloss xml:lang="eng">sound (e.g. dial tone)</gloss>
+            <gloss xml:lang="eng">beep</gloss>
+            <gloss xml:lang="pol">dźwięk (np. sygnał wybierania, tonu)</gloss>
+            <gloss xml:lang="pol">sygnał dźwiękowy</gloss>
+        </sense>
+        <sense>
+            <pos>noun (common) (futsuumeishi)</pos>
+            <xref type="see" seq="1068560" xr="スクリーントーン">スクリーントーン</xref>
+            <field>manga</field>
+            <misc>abbreviation</misc>
+            <gloss xml:lang="eng">screentone</gloss>
+            <gloss xml:lang="pol">warstwa tekstur</gloss>
+            <gloss xml:lang="pol">cieniowania na rysunkach</gloss>
         </sense>
         <misc>
             <oldPolishJapaneseDictionary>
@@ -219174,13 +220067,13 @@
             <pos>noun (common) (futsuumeishi)</pos>
             <s_inf xml:lang="pol">ang: drive-in bank</s_inf>
             <gloss xml:lang="eng">drive-in bank</gloss>
-            <gloss xml:lang="pol">???</gloss>
+            <gloss xml:lang="pol">bank z obsługą z samochodu</gloss>
         </sense>
         <misc>
             <oldPolishJapaneseDictionary>
                 <entries id="91648" dictionaryEntryTypeList="WORD_NOUN" kana="ドライブインバンク" romaji="doraibu in banku" uniqueKey="-/ドライブインバンク/1"/>
                 <entries id="91707" dictionaryEntryTypeList="WORD_NOUN" kana="ドライブイン・バンク" romaji="doraibu in banku" uniqueKey="-/ドライブイン・バンク/1"/>
-                <attributeList type="PRIORITY" value="999"/>
+                <attributeList type="PRIORITY" value="255"/>
                 <groupsList>OTHER</groupsList>
             </oldPolishJapaneseDictionary>
         </misc>
@@ -220724,8 +221617,9 @@
         <sense>
             <pos>noun (common) (futsuumeishi)</pos>
             <s_inf xml:lang="pol">ang: dress</s_inf>
-            <gloss xml:lang="eng">dress</gloss>
-            <gloss xml:lang="pol">sukienka</gloss>
+            <gloss xml:lang="eng">dress (esp. a formal one)</gloss>
+            <gloss xml:lang="eng">gown</gloss>
+            <gloss xml:lang="pol">sukienka (zwłaszcza wieczorowa)</gloss>
             <gloss xml:lang="pol">suknia</gloss>
         </sense>
         <misc>
@@ -224366,6 +225260,21 @@
             <gloss xml:lang="eng">license plate</gloss>
             <gloss xml:lang="pol">tablica rejestracyjna</gloss>
         </sense>
+        <sense>
+            <pos>noun (common) (futsuumeishi)</pos>
+            <gloss xml:lang="eng">issue number (of a periodical)</gloss>
+            <gloss xml:lang="pol">numer (czasopisma)</gloss>
+        </sense>
+        <sense>
+            <pos>noun (common) (futsuumeishi)</pos>
+            <field>music</field>
+            <gloss xml:lang="eng">number</gloss>
+            <gloss xml:lang="eng">song</gloss>
+            <gloss xml:lang="eng">piece</gloss>
+            <gloss xml:lang="pol">numer</gloss>
+            <gloss xml:lang="pol">utwór</gloss>
+            <gloss xml:lang="pol">kawałek</gloss>
+        </sense>
         <misc>
             <oldPolishJapaneseDictionary>
                 <entries id="13635" dictionaryEntryTypeList="WORD_NOUN" kana="ナンバー" romaji="nanbaa" uniqueKey="-/ナンバー/1"/>
@@ -225065,15 +225974,20 @@
         <r_ele>
             <reb kana_type="KATAKANA" romaji="nikkeru kadomiumu">ニッケルカドミウム</reb>
         </r_ele>
+        <r_ele>
+            <reb kana_type="KATAKANA" romaji="nikkeru kadomiumu">ニッケル・カドミウム</reb>
+        </r_ele>
         <sense>
             <pos>noun (common) (futsuumeishi)</pos>
             <s_inf xml:lang="pol">ang: nickel-cadmium</s_inf>
             <gloss xml:lang="eng">nickel-cadmium</gloss>
             <gloss xml:lang="pol">nikiel-kadm</gloss>
+            <gloss xml:lang="pol">niklowo-kadmowy</gloss>
         </sense>
         <misc>
             <oldPolishJapaneseDictionary>
                 <entries id="156443" dictionaryEntryTypeList="WORD_NOUN" kana="ニッケルカドミウム" romaji="nikkeru kadomiumu" uniqueKey="-/ニッケルカドミウム/1"/>
+                <entries id="328586" dictionaryEntryTypeList="WORD_NOUN" kana="ニッケル・カドミウム" romaji="nikkeru kadomiumu" uniqueKey="-/ニッケル・カドミウム/1"/>
                 <attributeList type="PRIORITY" value="255"/>
                 <groupsList>OTHER</groupsList>
             </oldPolishJapaneseDictionary>
@@ -227721,6 +228635,12 @@
             <gloss xml:lang="eng">storyboard</gloss>
             <gloss xml:lang="eng">rough draft</gloss>
             <gloss xml:lang="pol">rozrysowanie kadrów</gloss>
+        </sense>
+        <sense>
+            <pos>noun (common) (futsuumeishi)</pos>
+            <field>manga</field>
+            <gloss xml:lang="eng">dialogue in a speech balloon</gloss>
+            <gloss xml:lang="pol">dialog w dymku</gloss>
         </sense>
         <misc>
             <oldPolishJapaneseDictionary>
@@ -231912,7 +232832,6 @@
         <sense>
             <pos>noun (common) (futsuumeishi)</pos>
             <field>music</field>
-            <s_inf xml:lang="pol">muzyka, słowo pochodzenia włoskiego</s_inf>
             <gloss xml:lang="eng">non troppo</gloss>
             <gloss xml:lang="pol">non troppo</gloss>
         </sense>
@@ -236094,10 +237013,11 @@
         <sense>
             <pos>noun (common) (futsuumeishi)</pos>
             <field>food, cooking</field>
-            <s_inf xml:lang="pol">ang: ham and salad</s_inf>
+            <s_inf xml:lang="pol">ang: ham salad</s_inf>
             <gloss xml:lang="eng">ham salad</gloss>
             <gloss xml:lang="eng">ham and salad</gloss>
             <gloss xml:lang="pol">szynka i sałatka</gloss>
+            <gloss xml:lang="pol">szynka z sałatką</gloss>
         </sense>
         <misc>
             <oldPolishJapaneseDictionary>
@@ -240481,7 +241401,7 @@
         <lsource xml:lang="fre">baccalauréat</lsource>
         <sense>
             <pos>noun (common) (futsuumeishi)</pos>
-            <s_inf xml:lang="pol">tytuł (matura), który otrzymuje uczeń po udanym egzaminie kończącym francuskie Lycée (liceum)</s_inf>
+            <s_inf xml:lang="pol">francuski egzamin maturalny zdawany na zakończenie nauki w liceum</s_inf>
             <gloss xml:lang="eng">baccalaureate</gloss>
             <gloss xml:lang="pol">baccalauréat</gloss>
         </sense>
@@ -242833,7 +243753,6 @@
         <lsource ls_wasei="y" xml:lang="eng">back-mirror</lsource>
         <sense>
             <pos>noun (common) (futsuumeishi)</pos>
-            <s_inf xml:lang="pol">ang: back mirror</s_inf>
             <gloss xml:lang="eng">rearview mirror</gloss>
             <gloss xml:lang="pol">lusterko w środku samochodu</gloss>
             <gloss xml:lang="pol">lusterko wsteczne</gloss>

@@ -562,24 +562,6 @@
         </misc>
     </entry>
     <entry>
-        <ent_seq>7310874</ent_seq>
-        <r_ele>
-            <reb kana_type="HIRAGANA" romaji="dobo dobo">どぼどぼ</reb>
-        </r_ele>
-        <sense>
-            <pos>adverb (fukushi)</pos>
-            <pos>adverb taking the 'to' particle</pos>
-            <gloss xml:lang="pol">wylewanie się</gloss>
-            <gloss xml:lang="pol">nalewanie (gęstego płynu)</gloss>
-        </sense>
-        <misc>
-            <oldPolishJapaneseDictionary notExistsInJMdict="true">
-                <entries id="310874" dictionaryEntryTypeList="WORD_ADVERB,WORD_ADVERB_TO" kana="どぼどぼ" romaji="dobo dobo" uniqueKey="-/どぼどぼ/1"/>
-                <groupsList>OTHER</groupsList>
-            </oldPolishJapaneseDictionary>
-        </misc>
-    </entry>
-    <entry>
         <ent_seq>7312568</ent_seq>
         <k_ele>
             <keb>利休茶</keb>
@@ -1576,6 +1558,264 @@
         <misc>
             <oldPolishJapaneseDictionary notExistsInJMdict="true">
                 <entries id="327258" dictionaryEntryTypeList="WORD_VERB_RU" kanji="停学処分を受ける" kana="ていがくしょぶんをうける" romaji="teigaku shobun o ukeru" uniqueKey="停学処分を受ける/ていがくしょぶんをうける/1"/>
+                <groupsList>OTHER</groupsList>
+            </oldPolishJapaneseDictionary>
+        </misc>
+    </entry>
+    <entry>
+        <ent_seq>7328589</ent_seq>
+        <k_ele>
+            <keb>汐干</keb>
+        </k_ele>
+        <r_ele>
+            <reb kana_type="HIRAGANA" romaji="shiohi">しおひ</reb>
+        </r_ele>
+        <sense>
+            <pos>noun (common) (futsuumeishi)</pos>
+            <gloss xml:lang="pol">odpływ</gloss>
+        </sense>
+        <misc>
+            <oldPolishJapaneseDictionary notExistsInJMdict="true">
+                <entries id="328589" dictionaryEntryTypeList="WORD_NOUN" kanji="汐干" kana="しおひ" romaji="shiohi" uniqueKey="汐干/しおひ/1"/>
+                <groupsList>OTHER</groupsList>
+            </oldPolishJapaneseDictionary>
+        </misc>
+    </entry>
+    <entry>
+        <ent_seq>7328590</ent_seq>
+        <k_ele>
+            <keb>晩課</keb>
+        </k_ele>
+        <r_ele>
+            <reb kana_type="HIRAGANA" romaji="banka">ばんか</reb>
+        </r_ele>
+        <sense>
+            <pos>noun (common) (futsuumeishi)</pos>
+            <s_inf xml:lang="pol">nabożeństwo chrześcijańskie sprawowane wieczorami, według tradycji o zachodzie Słońca, stąd w kościołach wschodnich zwane wieczernią</s_inf>
+            <gloss xml:lang="pol">nieszpory</gloss>
+        </sense>
+        <misc>
+            <oldPolishJapaneseDictionary notExistsInJMdict="true">
+                <entries id="328590" dictionaryEntryTypeList="WORD_NOUN" kanji="晩課" kana="ばんか" romaji="banka" uniqueKey="晩課/ばんか/1"/>
+                <groupsList>OTHER</groupsList>
+            </oldPolishJapaneseDictionary>
+        </misc>
+    </entry>
+    <entry>
+        <ent_seq>7328591</ent_seq>
+        <k_ele>
+            <keb>音楽をかける</keb>
+        </k_ele>
+        <r_ele>
+            <reb kana_type="HIRAGANA" romaji="ongaku o kakeru">おんがくをかける</reb>
+        </r_ele>
+        <sense>
+            <pos>Ichidan verb</pos>
+            <pos>expressions (phrases, clauses, etc.)</pos>
+            <gloss xml:lang="pol">puszczać muzykę</gloss>
+            <gloss xml:lang="pol">puścić muzykę</gloss>
+            <gloss xml:lang="pol">odtwarzać muzykę</gloss>
+        </sense>
+        <misc>
+            <oldPolishJapaneseDictionary notExistsInJMdict="true">
+                <entries id="328591" dictionaryEntryTypeList="WORD_VERB_RU,WORD_EXPRESSION" kanji="音楽をかける" kana="おんがくをかける" romaji="ongaku o kakeru" uniqueKey="音楽をかける/おんがくをかける/1"/>
+                <groupsList>OTHER</groupsList>
+            </oldPolishJapaneseDictionary>
+        </misc>
+    </entry>
+    <entry>
+        <ent_seq>7328592</ent_seq>
+        <k_ele>
+            <keb>音楽を再生する</keb>
+        </k_ele>
+        <r_ele>
+            <reb kana_type="HIRAGANA" romaji="ongaku o saisei suru">おんがくをさいせいする</reb>
+        </r_ele>
+        <sense>
+            <pos>suru verb - included</pos>
+            <pos>expressions (phrases, clauses, etc.)</pos>
+            <gloss xml:lang="pol">puszczać muzykę</gloss>
+            <gloss xml:lang="pol">puścić muzykę</gloss>
+            <gloss xml:lang="pol">odtwarzać muzykę</gloss>
+        </sense>
+        <misc>
+            <oldPolishJapaneseDictionary notExistsInJMdict="true">
+                <entries id="328592" dictionaryEntryTypeList="WORD_VERB_IRREGULAR,WORD_EXPRESSION" kanji="音楽を再生する" kana="おんがくをさいせいする" romaji="ongaku o saisei suru" uniqueKey="音楽を再生する/おんがくをさいせいする/1"/>
+                <groupsList>OTHER</groupsList>
+            </oldPolishJapaneseDictionary>
+        </misc>
+    </entry>
+    <entry>
+        <ent_seq>7328593</ent_seq>
+        <k_ele>
+            <keb>アク抜き</keb>
+        </k_ele>
+        <r_ele>
+            <reb kana_type="KATAKANA_HIRAGANA" romaji="aku nuki">アクぬき</reb>
+        </r_ele>
+        <sense>
+            <pos>noun (common) (futsuumeishi)</pos>
+            <gloss xml:lang="pol">usuwane goryczy</gloss>
+            <gloss xml:lang="pol">usuwanie cierpkiego smaku</gloss>
+        </sense>
+        <misc>
+            <oldPolishJapaneseDictionary notExistsInJMdict="true">
+                <entries id="328593" dictionaryEntryTypeList="WORD_NOUN" kanji="アク抜き" kana="アクぬき" romaji="aku nuki" uniqueKey="アク抜き/アクぬき/1"/>
+                <groupsList>OTHER</groupsList>
+            </oldPolishJapaneseDictionary>
+        </misc>
+    </entry>
+    <entry>
+        <ent_seq>7328594</ent_seq>
+        <r_ele>
+            <reb kana_type="KATAKANA_HIRAGANA" romaji="seeru ni natte iru">セールになっている</reb>
+        </r_ele>
+        <sense>
+            <pos>expressions (phrases, clauses, etc.)</pos>
+            <gloss xml:lang="pol">być na przecenie</gloss>
+            <gloss xml:lang="pol">być przecenionym</gloss>
+            <gloss xml:lang="pol">być na wyprzedaży</gloss>
+            <gloss xml:lang="pol">być objętym promocją</gloss>
+        </sense>
+        <misc>
+            <oldPolishJapaneseDictionary notExistsInJMdict="true">
+                <entries id="328594" dictionaryEntryTypeList="WORD_EXPRESSION" kana="セールになっている" romaji="seeru ni natte iru" uniqueKey="-/セールになっている/1"/>
+                <groupsList>OTHER</groupsList>
+            </oldPolishJapaneseDictionary>
+        </misc>
+    </entry>
+    <entry>
+        <ent_seq>7328595</ent_seq>
+        <k_ele>
+            <keb>楽をする</keb>
+        </k_ele>
+        <r_ele>
+            <reb kana_type="HIRAGANA" romaji="raku o suru">らくをする</reb>
+        </r_ele>
+        <sense>
+            <pos>expressions (phrases, clauses, etc.)</pos>
+            <gloss xml:lang="pol">ułatwić sobie życie</gloss>
+            <gloss xml:lang="pol">zrobić coś przyjemniejszym</gloss>
+        </sense>
+        <misc>
+            <oldPolishJapaneseDictionary notExistsInJMdict="true">
+                <entries id="328595" dictionaryEntryTypeList="WORD_EXPRESSION" kanji="楽をする" kana="らくをする" romaji="raku o suru" uniqueKey="楽をする/らくをする/1"/>
+                <groupsList>OTHER</groupsList>
+            </oldPolishJapaneseDictionary>
+        </misc>
+    </entry>
+    <entry>
+        <ent_seq>7328596</ent_seq>
+        <k_ele>
+            <keb>楽をして</keb>
+        </k_ele>
+        <r_ele>
+            <reb kana_type="HIRAGANA" romaji="raku o shite">らくをして</reb>
+        </r_ele>
+        <sense>
+            <pos>expressions (phrases, clauses, etc.)</pos>
+            <gloss xml:lang="pol">z łatwością</gloss>
+        </sense>
+        <misc>
+            <oldPolishJapaneseDictionary notExistsInJMdict="true">
+                <entries id="328596" dictionaryEntryTypeList="WORD_EXPRESSION" kanji="楽をして" kana="らくをして" romaji="raku o shite" uniqueKey="楽をして/らくをして/1"/>
+                <groupsList>OTHER</groupsList>
+            </oldPolishJapaneseDictionary>
+        </misc>
+    </entry>
+    <entry>
+        <ent_seq>7328597</ent_seq>
+        <k_ele>
+            <keb>代行輸送</keb>
+        </k_ele>
+        <r_ele>
+            <reb kana_type="HIRAGANA" romaji="daikou yusou">だいこうゆそう</reb>
+        </r_ele>
+        <sense>
+            <pos>noun (common) (futsuumeishi)</pos>
+            <s_inf xml:lang="pol">najczęściej oznacza przewóz pasażerów autobusami zamiast pociągów, np. z powodu awarii lub wstrzymania ruchu</s_inf>
+            <gloss xml:lang="pol">transport zastępczy</gloss>
+        </sense>
+        <misc>
+            <oldPolishJapaneseDictionary notExistsInJMdict="true">
+                <entries id="328597" dictionaryEntryTypeList="WORD_NOUN" kanji="代行輸送" kana="だいこうゆそう" romaji="daikou yusou" uniqueKey="代行輸送/だいこうゆそう/1"/>
+                <groupsList>OTHER</groupsList>
+            </oldPolishJapaneseDictionary>
+        </misc>
+    </entry>
+    <entry>
+        <ent_seq>7328598</ent_seq>
+        <k_ele>
+            <keb>差がつかない</keb>
+        </k_ele>
+        <r_ele>
+            <reb kana_type="HIRAGANA" romaji="sa ga tsukanai">さがつかない</reb>
+        </r_ele>
+        <sense>
+            <pos>expressions (phrases, clauses, etc.)</pos>
+            <s_inf xml:lang="pol">często używane w sporcie lub podczas wzajemnej rywalizacji</s_inf>
+            <gloss xml:lang="pol">iść łeb w łeb</gloss>
+            <gloss xml:lang="pol">nie ma wyraźnej przewagi</gloss>
+        </sense>
+        <misc>
+            <oldPolishJapaneseDictionary notExistsInJMdict="true">
+                <entries id="328598" dictionaryEntryTypeList="WORD_EXPRESSION" kanji="差がつかない" kana="さがつかない" romaji="sa ga tsukanai" uniqueKey="差がつかない/さがつかない/1"/>
+                <groupsList>OTHER</groupsList>
+            </oldPolishJapaneseDictionary>
+        </misc>
+    </entry>
+    <entry>
+        <ent_seq>7328599</ent_seq>
+        <k_ele>
+            <keb>薬師蛇</keb>
+        </k_ele>
+        <r_ele>
+            <reb kana_type="KATAKANA" romaji="kusushi hebi">クスシヘビ</reb>
+        </r_ele>
+        <sense>
+            <pos>noun (common) (futsuumeishi)</pos>
+            <s_inf xml:lang="pol">gatunek niejadowitego węża z rodziny połozowatych</s_inf>
+            <gloss xml:lang="pol">wąż Eskulapa</gloss>
+        </sense>
+        <misc>
+            <oldPolishJapaneseDictionary notExistsInJMdict="true">
+                <entries id="328599" dictionaryEntryTypeList="WORD_NOUN" kanji="薬師蛇" kana="クスシヘビ" romaji="kusushi hebi" uniqueKey="薬師蛇/クスシヘビ/1"/>
+                <groupsList>OTHER</groupsList>
+            </oldPolishJapaneseDictionary>
+        </misc>
+    </entry>
+    <entry>
+        <ent_seq>7328600</ent_seq>
+        <r_ele>
+            <reb kana_type="HIRAGANA" romaji="soko o nantoka">そこをなんとか</reb>
+        </r_ele>
+        <sense>
+            <pos>expressions (phrases, clauses, etc.)</pos>
+            <gloss xml:lang="pol">proszę coś wymyślić</gloss>
+            <gloss xml:lang="pol">proszę, zrób coś z tym</gloss>
+        </sense>
+        <misc>
+            <oldPolishJapaneseDictionary notExistsInJMdict="true">
+                <entries id="328600" dictionaryEntryTypeList="WORD_EXPRESSION" kana="そこをなんとか" romaji="soko o nantoka" uniqueKey="-/そこをなんとか/1"/>
+                <groupsList>OTHER</groupsList>
+            </oldPolishJapaneseDictionary>
+        </misc>
+    </entry>
+    <entry>
+        <ent_seq>7328601</ent_seq>
+        <r_ele>
+            <reb kana_type="KATAKANA" romaji="puranku">プランク</reb>
+        </r_ele>
+        <sense>
+            <pos>noun (common) (futsuumeishi)</pos>
+            <s_inf xml:lang="pol">statyczne ćwiczenie izometryczne angażujące wszystkie mięśnie głębokie brzucha, a także mięśnie pleców, ramion oraz nóg</s_inf>
+            <gloss xml:lang="pol">plank</gloss>
+            <gloss xml:lang="pol">deska</gloss>
+            <gloss xml:lang="pol">podpór przodem na przedramionach lub dłoniach</gloss>
+        </sense>
+        <misc>
+            <oldPolishJapaneseDictionary notExistsInJMdict="true">
+                <entries id="328601" dictionaryEntryTypeList="WORD_NOUN" kana="プランク" romaji="puranku" uniqueKey="-/プランク/1"/>
                 <groupsList>OTHER</groupsList>
             </oldPolishJapaneseDictionary>
         </misc>

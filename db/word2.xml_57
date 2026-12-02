@@ -8154,7 +8154,7 @@
             <keb>石油公団</keb>
         </k_ele>
         <r_ele>
-            <reb kana_type="HIRAGANA" romaji="sekiyu kouda">せきゆこうだ</reb>
+            <reb kana_type="HIRAGANA" romaji="sekiyu koudan">せきゆこうだん</reb>
         </r_ele>
         <sense>
             <pos>noun (common) (futsuumeishi)</pos>
@@ -8164,7 +8164,7 @@
         </sense>
         <misc>
             <oldPolishJapaneseDictionary>
-                <entries id="295272" dictionaryEntryTypeList="WORD_NOUN" kanji="石油公団" kana="せきゆこうだ" romaji="sekiyu kouda" uniqueKey="石油公団/せきゆこうだ/1"/>
+                <entries id="50270" dictionaryEntryTypeList="WORD_NOUN" kanji="石油公団" kana="せきゆこうだん" romaji="sekiyu koudan" uniqueKey="石油公団/せきゆこうだん/1"/>
                 <attributeList type="PRIORITY" value="255"/>
                 <groupsList>OTHER</groupsList>
             </oldPolishJapaneseDictionary>
@@ -14927,7 +14927,7 @@
             <keb>ザソプラノズ哀愁のマフィア</keb>
         </k_ele>
         <r_ele>
-            <reb kana_type="KATAKANA_HIRAGANA" romaji="za sopuranozu higeki no mafia">ザソプラノズひげきのマフィア</reb>
+            <reb kana_type="KATAKANA_HIRAGANA" romaji="za sopuranozu aishuu no mafia">ザソプラノズあいしゅうのマフィア</reb>
         </r_ele>
         <sense>
             <pos>noun (common) (futsuumeishi)</pos>
@@ -14938,8 +14938,8 @@
         </sense>
         <misc>
             <oldPolishJapaneseDictionary>
-                <entries id="300613" dictionaryEntryTypeList="WORD_NOUN" kanji="ザ・ソプラノズ哀愁のマフィア" kana="ザソプラノズひげきのマフィア" romaji="za sopuranozu higeki no mafia" uniqueKey="ザ・ソプラノズ哀愁のマフィア/ザソプラノズひげきのマフィア/1"/>
-                <entries id="300614" dictionaryEntryTypeList="WORD_NOUN" kanji="ザソプラノズ哀愁のマフィア" kana="ザソプラノズひげきのマフィア" romaji="za sopuranozu higeki no mafia" uniqueKey="ザソプラノズ哀愁のマフィア/ザソプラノズひげきのマフィア/1"/>
+                <entries id="300613" dictionaryEntryTypeList="WORD_NOUN" kanji="ザ・ソプラノズ哀愁のマフィア" kana="ザソプラノズあいしゅうのマフィア" romaji="za sopuranozu aishuu no mafia" uniqueKey="ザ・ソプラノズ哀愁のマフィア/ザソプラノズあいしゅうのマフィア/1"/>
+                <entries id="300614" dictionaryEntryTypeList="WORD_NOUN" kanji="ザソプラノズ哀愁のマフィア" kana="ザソプラノズあいしゅうのマフィア" romaji="za sopuranozu aishuu no mafia" uniqueKey="ザソプラノズ哀愁のマフィア/ザソプラノズあいしゅうのマフィア/1"/>
                 <attributeList type="PRIORITY" value="255"/>
                 <groupsList>OTHER</groupsList>
             </oldPolishJapaneseDictionary>

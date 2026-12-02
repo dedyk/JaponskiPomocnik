@@ -1135,7 +1135,6 @@
         <sense>
             <pos>noun (common) (futsuumeishi)</pos>
             <field>computing</field>
-            <s_inf xml:lang="pol">ang: system crash</s_inf>
             <gloss xml:lang="eng">system failure</gloss>
             <gloss xml:lang="eng">system crash</gloss>
             <gloss xml:lang="pol">awaria systemu</gloss>
@@ -1646,7 +1645,7 @@
         <sense>
             <pos>noun (common) (futsuumeishi)</pos>
             <field>computing</field>
-            <s_inf xml:lang="pol">informatyka, ang: system library</s_inf>
+            <s_inf xml:lang="pol">ang: system library</s_inf>
             <gloss xml:lang="eng">system library</gloss>
             <gloss xml:lang="pol">biblioteka systemowa</gloss>
         </sense>
@@ -4891,9 +4890,10 @@
         <sense>
             <pos>noun (common) (futsuumeishi)</pos>
             <field>computing</field>
-            <s_inf xml:lang="pol">informatyka, ang: job scheduler</s_inf>
+            <s_inf xml:lang="pol">ang: job scheduler</s_inf>
             <gloss xml:lang="eng">job scheduler</gloss>
             <gloss xml:lang="pol">szeregowanie zadań</gloss>
+            <gloss xml:lang="pol">harmonogram zadań</gloss>
         </sense>
         <misc>
             <oldPolishJapaneseDictionary>
@@ -5075,10 +5075,11 @@
         </r_ele>
         <sense>
             <pos>noun (common) (futsuumeishi)</pos>
-            <s_inf xml:lang="pol">standard nośnika dźwięku</s_inf>
+            <s_inf xml:lang="pol">optyczny nośnik dźwięku wysokiej rozdzielczości, opracowany przez firmy Sony i Philips i wprowadzony na rynek w 1999 roku jako następca płyty CD-Audio</s_inf>
             <gloss xml:lang="eng">Super Audio CD</gloss>
             <gloss xml:lang="eng">SACD</gloss>
             <gloss xml:lang="pol">Super Audio CD</gloss>
+            <gloss xml:lang="pol">SACD</gloss>
         </sense>
         <misc>
             <oldPolishJapaneseDictionary>
@@ -8965,14 +8966,14 @@
             <field>computing</field>
             <s_inf xml:lang="pol">ang: swapped in</s_inf>
             <gloss xml:lang="eng">swapping in (data from secondary storage to main memory)</gloss>
-            <gloss xml:lang="pol">???</gloss>
+            <gloss xml:lang="pol">wczytywanie danych z pamięci pomocniczej do pamięci głównej</gloss>
         </sense>
         <misc>
             <oldPolishJapaneseDictionary>
                 <entries id="76988" dictionaryEntryTypeList="WORD_NOUN" kana="スワップイン" romaji="suwappu in" uniqueKey="-/スワップイン/1"/>
                 <entries id="77029" dictionaryEntryTypeList="WORD_NOUN" kana="スワップ・イン" romaji="suwappu in" uniqueKey="-/スワップ・イン/1"/>
                 <attributeList type="SURU_VERB"/>
-                <attributeList type="PRIORITY" value="999"/>
+                <attributeList type="PRIORITY" value="255"/>
                 <groupsList>OTHER</groupsList>
             </oldPolishJapaneseDictionary>
         </misc>
@@ -9557,7 +9558,7 @@
         <sense>
             <pos>noun (common) (futsuumeishi)</pos>
             <field>computing</field>
-            <s_inf xml:lang="pol">informatyka, ang: segment table</s_inf>
+            <s_inf xml:lang="pol">ang: segment table</s_inf>
             <gloss xml:lang="eng">segment table</gloss>
             <gloss xml:lang="pol">tablica segmentu</gloss>
         </sense>
@@ -9914,6 +9915,7 @@
             <gloss xml:lang="eng">traditional animation</gloss>
             <gloss xml:lang="pol">animacja rysunkowa</gloss>
             <gloss xml:lang="pol">tradycyjna animacja</gloss>
+            <gloss xml:lang="pol">animacja rysowana ręcznie</gloss>
         </sense>
         <misc>
             <oldPolishJapaneseDictionary>
@@ -13546,7 +13548,7 @@
         <sense>
             <pos>noun (common) (futsuumeishi)</pos>
             <field>computing</field>
-            <s_inf xml:lang="pol">informatyka, ang: dynamic memory</s_inf>
+            <s_inf xml:lang="pol">ang: dynamic memory</s_inf>
             <gloss xml:lang="eng">dynamic memory</gloss>
             <gloss xml:lang="pol">pamięć dynamiczna</gloss>
         </sense>
@@ -13570,7 +13572,7 @@
         <sense>
             <pos>noun (common) (futsuumeishi)</pos>
             <field>computing</field>
-            <s_inf xml:lang="pol">informatyka, ang: dynamic relocation</s_inf>
+            <s_inf xml:lang="pol">ang: dynamic relocation</s_inf>
             <gloss xml:lang="eng">dynamic relocation</gloss>
             <gloss xml:lang="pol">dynamiczna relokacja</gloss>
         </sense>
@@ -14264,10 +14266,10 @@
             <pos>noun (common) (futsuumeishi)</pos>
             <field>computing</field>
             <misc>obsolete term</misc>
-            <s_inf xml:lang="pol">przestarzałe słowo, ang: down-line load</s_inf>
             <gloss xml:lang="eng">down-line loading</gloss>
             <gloss g_type="expl" xml:lang="eng">sending data from a central node to a remote node</gloss>
-            <gloss xml:lang="pol">wysyłanie danych z centralnego węzła do zdalnych węzłów</gloss>
+            <gloss xml:lang="pol">down-line loading</gloss>
+            <gloss g_type="expl" xml:lang="pol">wysyłanie danych z centralnego węzła do zdalnych węzłów</gloss>
         </sense>
         <misc>
             <oldPolishJapaneseDictionary>
@@ -14487,7 +14489,7 @@
         </r_ele>
         <sense>
             <pos>noun (common) (futsuumeishi)</pos>
-            <s_inf xml:lang="pol">ang: Double Space</s_inf>
+            <s_inf xml:lang="pol">ang: double space</s_inf>
             <gloss xml:lang="eng">double space</gloss>
             <gloss xml:lang="pol">napis z podwójnym odstępem</gloss>
             <gloss xml:lang="pol">napis z podwójną interlinią</gloss>
@@ -19151,10 +19153,10 @@
         <sense>
             <pos>noun (common) (futsuumeishi)</pos>
             <field>computing</field>
-            <s_inf xml:lang="pol">informatyka, zbiór instrukcji języka zapytań używanych do przetwarzania danych z bazy danych. Są to instrukcje takie jak: INSERT, UPDATE, DELETE i MERGE</s_inf>
+            <s_inf xml:lang="pol">zbiór instrukcji języka zapytań używanych do przetwarzania danych z bazy danych. Są to instrukcje takie jak: INSERT, UPDATE, DELETE i MERGE</s_inf>
             <gloss xml:lang="eng">data manipulation language</gloss>
             <gloss xml:lang="eng">DML</gloss>
-            <gloss xml:lang="pol">Data Manipulation Language</gloss>
+            <gloss xml:lang="pol">data manipulation language</gloss>
             <gloss xml:lang="pol">DML</gloss>
         </sense>
         <misc>
@@ -19454,11 +19456,11 @@
         <sense>
             <pos>noun (common) (futsuumeishi)</pos>
             <field>computing</field>
-            <s_inf xml:lang="pol">informatyka</s_inf>
+            <s_inf xml:lang="pol">ang: Data Definition Language</s_inf>
             <gloss xml:lang="eng">data definition language</gloss>
             <gloss xml:lang="eng">DDL</gloss>
             <gloss xml:lang="pol">język definicji danych</gloss>
-            <gloss xml:lang="pol">DDL (ang: Data Definition Language)</gloss>
+            <gloss xml:lang="pol">DDL</gloss>
         </sense>
         <misc>
             <oldPolishJapaneseDictionary>
@@ -21344,7 +21346,7 @@
         <sense>
             <pos>noun (common) (futsuumeishi)</pos>
             <field>computing</field>
-            <s_inf xml:lang="pol">informatyka, ang: disk operating system</s_inf>
+            <s_inf xml:lang="pol">ang: disk operating system</s_inf>
             <gloss xml:lang="eng">disk operating system</gloss>
             <gloss xml:lang="eng">DOS</gloss>
             <gloss xml:lang="pol">DOS</gloss>
@@ -24059,7 +24061,7 @@
         <sense>
             <pos>noun (common) (futsuumeishi)</pos>
             <field>computing</field>
-            <s_inf xml:lang="pol">informatyka, ang: debug(ger) flag</s_inf>
+            <s_inf xml:lang="pol">ang: debug flag</s_inf>
             <gloss xml:lang="eng">debug flag</gloss>
             <gloss xml:lang="pol">flaga debugowania</gloss>
             <gloss xml:lang="pol">flaga debugera</gloss>
@@ -28916,9 +28918,10 @@
         <sense>
             <pos>noun (common) (futsuumeishi)</pos>
             <field>computing</field>
-            <s_inf xml:lang="pol">informatyka, ang: null field</s_inf>
+            <s_inf xml:lang="pol">ang: null field</s_inf>
             <gloss xml:lang="eng">null field</gloss>
             <gloss xml:lang="pol">puste pole</gloss>
+            <gloss xml:lang="pol">nullowe pole</gloss>
         </sense>
         <misc>
             <oldPolishJapaneseDictionary>
@@ -29138,7 +29141,7 @@
         <sense>
             <pos>noun (common) (futsuumeishi)</pos>
             <field>computing</field>
-            <s_inf xml:lang="pol">informatyka, ang: name service</s_inf>
+            <s_inf xml:lang="pol">ang: name service</s_inf>
             <gloss xml:lang="eng">name service</gloss>
             <gloss xml:lang="pol">usługa nazw</gloss>
         </sense>
@@ -29256,7 +29259,7 @@
         <sense>
             <pos>noun (common) (futsuumeishi)</pos>
             <field>computing</field>
-            <s_inf xml:lang="pol">informatyka, ang: native format</s_inf>
+            <s_inf xml:lang="pol">ang: native format</s_inf>
             <gloss xml:lang="eng">native format</gloss>
             <gloss xml:lang="pol">natywny format</gloss>
         </sense>
@@ -31488,7 +31491,7 @@
             <keb>ハードウェアＴ＆Ｌ</keb>
         </k_ele>
         <r_ele>
-            <reb kana_type="KATAKANA" romaji="haadowea tiia ndo eru">ハードウェアティーアンドエル</reb>
+            <reb kana_type="KATAKANA" romaji="haadowea tii ando eru">ハードウェアティーアンドエル</reb>
         </r_ele>
         <sense>
             <pos>noun (common) (futsuumeishi)</pos>
@@ -31501,7 +31504,7 @@
         </sense>
         <misc>
             <oldPolishJapaneseDictionary>
-                <entries id="93220" dictionaryEntryTypeList="WORD_NOUN" kanji="ハードウェアＴ＆Ｌ" kana="ハードウェアティーアンドエル" romaji="haadowea tiia ndo eru" uniqueKey="ハードウェアＴ＆Ｌ/ハードウェアティーアンドエル/1"/>
+                <entries id="93220" dictionaryEntryTypeList="WORD_NOUN" kanji="ハードウェアＴ＆Ｌ" kana="ハードウェアティーアンドエル" romaji="haadowea tii ando eru" uniqueKey="ハードウェアＴ＆Ｌ/ハードウェアティーアンドエル/1"/>
                 <attributeList type="PRIORITY" value="255"/>
                 <groupsList>OTHER</groupsList>
             </oldPolishJapaneseDictionary>
@@ -31588,7 +31591,7 @@
         <sense>
             <pos>noun (common) (futsuumeishi)</pos>
             <field>computing</field>
-            <s_inf xml:lang="pol">informatyka, ang: hardware based</s_inf>
+            <s_inf xml:lang="pol">ang: hardware based</s_inf>
             <gloss xml:lang="eng">hardware based</gloss>
             <gloss xml:lang="pol">oparte na sprzęcie</gloss>
         </sense>
@@ -31680,7 +31683,7 @@
         <sense>
             <pos>noun (common) (futsuumeishi)</pos>
             <field>computing</field>
-            <s_inf xml:lang="pol">informatyka, ang: hard sector</s_inf>
+            <s_inf xml:lang="pol">ang: hard sector</s_inf>
             <gloss xml:lang="eng">hard sector</gloss>
             <gloss xml:lang="pol">twardy sektor</gloss>
         </sense>
@@ -33474,6 +33477,7 @@
             <gloss xml:lang="eng">hand-held scanner</gloss>
             <gloss xml:lang="eng">handheld scanner</gloss>
             <gloss xml:lang="pol">przenośny skaner</gloss>
+            <gloss xml:lang="pol">skaner ręczny</gloss>
         </sense>
         <misc>
             <oldPolishJapaneseDictionary>
@@ -34998,7 +35002,6 @@
         <sense>
             <pos>noun (common) (futsuumeishi)</pos>
             <field>computing</field>
-            <s_inf xml:lang="pol">informatyka</s_inf>
             <gloss xml:lang="eng">bus master</gloss>
             <gloss xml:lang="pol">bus master</gloss>
         </sense>
@@ -37855,13 +37858,13 @@
             <field>computing</field>
             <s_inf xml:lang="pol">ang: packaged software</s_inf>
             <gloss xml:lang="eng">packaged software</gloss>
-            <gloss xml:lang="pol">???</gloss>
+            <gloss xml:lang="pol">oprogramowanie w pakiecie</gloss>
         </sense>
         <misc>
             <oldPolishJapaneseDictionary>
                 <entries id="80073" dictionaryEntryTypeList="WORD_NOUN" kana="パッケージソフト" romaji="pakkeeji sofuto" uniqueKey="-/パッケージソフト/1"/>
                 <entries id="80123" dictionaryEntryTypeList="WORD_NOUN" kana="パッケージ・ソフト" romaji="pakkeeji sofuto" uniqueKey="-/パッケージ・ソフト/1"/>
-                <attributeList type="PRIORITY" value="999"/>
+                <attributeList type="PRIORITY" value="255"/>
                 <groupsList>OTHER</groupsList>
             </oldPolishJapaneseDictionary>
         </misc>
@@ -39689,7 +39692,7 @@
         <sense>
             <pos>noun (common) (futsuumeishi)</pos>
             <field>computing</field>
-            <s_inf xml:lang="pol">informatyka, ang: bit-field</s_inf>
+            <s_inf xml:lang="pol">ang: bit-field</s_inf>
             <gloss xml:lang="eng">bit-field</gloss>
             <gloss xml:lang="pol">pole bitowe</gloss>
         </sense>
@@ -42120,7 +42123,8 @@
             <field>computing</field>
             <s_inf xml:lang="pol">ang: pin jack</s_inf>
             <gloss xml:lang="eng">pin jack</gloss>
-            <gloss xml:lang="pol">pinowe gniazdo</gloss>
+            <gloss xml:lang="pol">gniazdo wtykowe</gloss>
+            <gloss xml:lang="pol">gniazdo pinowe</gloss>
         </sense>
         <misc>
             <oldPolishJapaneseDictionary>
@@ -47165,7 +47169,7 @@
         <sense>
             <pos>noun (common) (futsuumeishi)</pos>
             <field>computing</field>
-            <s_inf xml:lang="pol">informatyka, sieci komputerowe</s_inf>
+            <s_inf xml:lang="pol">sieci komputerowe</s_inf>
             <gloss xml:lang="eng">frame relay service</gloss>
             <gloss xml:lang="pol">frame relay service</gloss>
         </sense>
@@ -50110,10 +50114,10 @@
     <entry>
         <ent_seq>2326840</ent_seq>
         <r_ele>
-            <reb kana_type="KATAKANA" romaji="puriinsutooru sofutowea">プリインストールソフトウェア</reb>
+            <reb kana_type="KATAKANA_EXCEPTION" romaji="puriinsutooru sofutowea">プリインストールソフトウェア</reb>
         </r_ele>
         <r_ele>
-            <reb kana_type="KATAKANA" romaji="puriinsutooru sofutowea">プリインストール・ソフトウェア</reb>
+            <reb kana_type="KATAKANA_EXCEPTION" romaji="puriinsutooru sofutowea">プリインストール・ソフトウェア</reb>
         </r_ele>
         <sense>
             <pos>noun (common) (futsuumeishi)</pos>
@@ -52468,13 +52472,14 @@
             <field>computing</field>
             <s_inf xml:lang="pol">ang: processor bound</s_inf>
             <gloss xml:lang="eng">processor bound</gloss>
-            <gloss xml:lang="pol">???</gloss>
+            <gloss xml:lang="pol">ograniczenie procesora</gloss>
+            <gloss xml:lang="pol">ograniczone wydajnością procesora</gloss>
         </sense>
         <misc>
             <oldPolishJapaneseDictionary>
                 <entries id="94605" dictionaryEntryTypeList="WORD_NOUN,WORD_ADJECTIVE_NO" kana="プロセッサバウンド" romaji="purosessa baundo" uniqueKey="-/プロセッサバウンド/1"/>
                 <entries id="94649" dictionaryEntryTypeList="WORD_NOUN,WORD_ADJECTIVE_NO" kana="プロセッサ・バウンド" romaji="purosessa baundo" uniqueKey="-/プロセッサ・バウンド/1"/>
-                <attributeList type="PRIORITY" value="999"/>
+                <attributeList type="PRIORITY" value="255"/>
                 <groupsList>OTHER</groupsList>
             </oldPolishJapaneseDictionary>
         </misc>
@@ -55073,7 +55078,7 @@
         <sense>
             <pos>noun (common) (futsuumeishi)</pos>
             <field>computing</field>
-            <s_inf xml:lang="pol">informatyka, ang: page fault</s_inf>
+            <s_inf xml:lang="pol">ang: page fault</s_inf>
             <gloss xml:lang="eng">page fault</gloss>
             <gloss xml:lang="pol">błąd strony</gloss>
         </sense>
@@ -57347,15 +57352,15 @@
     <entry>
         <ent_seq>2330680</ent_seq>
         <r_ele>
-            <reb kana_type="KATAKANA" romaji="pointo tsuu maruchipointo">ポイントツウマルチポイント</reb>
+            <reb kana_type="KATAKANA_EXCEPTION" romaji="pointo tsuu maruchipointo">ポイントツウマルチポイント</reb>
         </r_ele>
         <r_ele>
-            <reb kana_type="KATAKANA" romaji="pointo tsuu maruchipointo">ポイント・ツウ・マルチポイント</reb>
+            <reb kana_type="KATAKANA_EXCEPTION" romaji="pointo tsuu maruchipointo">ポイント・ツウ・マルチポイント</reb>
         </r_ele>
         <sense>
             <pos>noun (common) (futsuumeishi)</pos>
             <field>computing</field>
-            <s_inf xml:lang="pol">informatyka, ang: point to multipoint</s_inf>
+            <s_inf xml:lang="pol">ang: point to multipoint</s_inf>
             <gloss xml:lang="eng">point to multipoint</gloss>
             <gloss xml:lang="pol">transmisja z jednego miejsca do wielu odbiorców</gloss>
         </sense>
@@ -62729,7 +62734,7 @@
         <sense>
             <pos>noun (common) (futsuumeishi)</pos>
             <field>computing</field>
-            <s_inf xml:lang="pol">szczególnie oprogramowania, ang: major version up</s_inf>
+            <s_inf xml:lang="pol">szczególnie oprogramowania</s_inf>
             <gloss xml:lang="eng">major upgrade (esp. software)</gloss>
             <gloss xml:lang="eng">major update</gloss>
             <gloss xml:lang="pol">duży upgrade</gloss>
@@ -67250,14 +67255,15 @@
             <s_inf xml:lang="pol">ang: light-pen hit</s_inf>
             <gloss xml:lang="eng">light-pen detection</gloss>
             <gloss xml:lang="eng">light-pen hit</gloss>
-            <gloss xml:lang="pol">???</gloss>
+            <gloss xml:lang="pol">wykrywanie pióra świetlnego</gloss>
+            <gloss xml:lang="pol">trafienie piórem świetlnym</gloss>
         </sense>
         <misc>
             <oldPolishJapaneseDictionary>
                 <entries id="76818" dictionaryEntryTypeList="WORD_NOUN" kana="ライトペンヒット" romaji="raito pen hitto" uniqueKey="-/ライトペンヒット/1"/>
                 <entries id="76870" dictionaryEntryTypeList="WORD_NOUN" kana="ライトペン・ヒット" romaji="raito pen hitto" uniqueKey="-/ライトペン・ヒット/1"/>
                 <entries id="76871" dictionaryEntryTypeList="WORD_NOUN" kana="ライト・ペン・ヒット" romaji="raito pen hitto" uniqueKey="-/ライト・ペン・ヒット/1"/>
-                <attributeList type="PRIORITY" value="999"/>
+                <attributeList type="PRIORITY" value="255"/>
                 <groupsList>OTHER</groupsList>
             </oldPolishJapaneseDictionary>
         </misc>
@@ -67739,7 +67745,7 @@
         <sense>
             <pos>noun (common) (futsuumeishi)</pos>
             <field>computing</field>
-            <s_inf xml:lang="pol">informatyka, najprostszy algorytm szeregowania dla procesów w systemie operacyjnym, który przydziela każdemu procesowi odpowiednie przedziały czasowe, nie uwzględniając żadnych priorytetów, ang: round-robin algorithm</s_inf>
+            <s_inf xml:lang="pol">najprostszy algorytm szeregowania dla procesów w systemie operacyjnym, który przydziela każdemu procesowi odpowiednie przedziały czasowe, nie uwzględniając żadnych priorytetów, ang: round-robin algorithm</s_inf>
             <gloss xml:lang="eng">round-robin algorithm</gloss>
             <gloss xml:lang="pol">algorytm round-robin</gloss>
             <gloss xml:lang="pol">algorytm karuzelowy</gloss>
@@ -68888,7 +68894,6 @@
             <pos>noun (common) (futsuumeishi)</pos>
             <xref type="see" seq="2833614" xr="リージョンコード">リージョンコード</xref>
             <misc>rare term</misc>
-            <s_inf xml:lang="pol">ang: Regional Code</s_inf>
             <gloss xml:lang="eng">region code</gloss>
             <gloss xml:lang="pol">kod regionalny</gloss>
         </sense>
@@ -69771,9 +69776,9 @@
         <sense>
             <pos>noun (common) (futsuumeishi)</pos>
             <field>computing</field>
-            <s_inf xml:lang="pol">ang: RETURN key</s_inf>
+            <s_inf xml:lang="pol">ang: return key</s_inf>
             <gloss xml:lang="eng">return key</gloss>
-            <gloss xml:lang="pol">klawisz RETURN</gloss>
+            <gloss xml:lang="pol">klawisz return</gloss>
         </sense>
         <misc>
             <oldPolishJapaneseDictionary>
@@ -69938,14 +69943,14 @@
         <sense>
             <pos>noun (common) (futsuumeishi)</pos>
             <field>computing</field>
-            <s_inf xml:lang="pol">ang: ripping</s_inf>
+            <s_inf xml:lang="pol">np. płyty CD, DVD i etc, ang: ripping</s_inf>
             <gloss xml:lang="eng">ripping (of a CD, DVD, etc.)</gloss>
-            <gloss xml:lang="pol">???</gloss>
+            <gloss xml:lang="pol">zgrywanie</gloss>
         </sense>
         <misc>
             <oldPolishJapaneseDictionary>
                 <entries id="158379" dictionaryEntryTypeList="WORD_NOUN" kana="リッピング" romaji="rippingu" uniqueKey="-/リッピング/1"/>
-                <attributeList type="PRIORITY" value="999"/>
+                <attributeList type="PRIORITY" value="255"/>
                 <groupsList>OTHER</groupsList>
             </oldPolishJapaneseDictionary>
         </misc>
@@ -70538,6 +70543,7 @@
             <s_inf xml:lang="pol">ang: remote access</s_inf>
             <gloss xml:lang="eng">remote access</gloss>
             <gloss xml:lang="pol">zdalny dostęp</gloss>
+            <gloss xml:lang="pol">dostęp zdalny</gloss>
         </sense>
         <misc>
             <oldPolishJapaneseDictionary>
@@ -70562,7 +70568,7 @@
             <s_inf xml:lang="pol">ang: Remote Access Services, RAS</s_inf>
             <gloss xml:lang="eng">Remote Access Services</gloss>
             <gloss xml:lang="eng">RAS</gloss>
-            <gloss xml:lang="pol">usługa zdalnego dostępu</gloss>
+            <gloss xml:lang="pol">Usługa Zdalnego Dostępu</gloss>
         </sense>
         <misc>
             <oldPolishJapaneseDictionary>
@@ -71205,7 +71211,7 @@
         <sense>
             <pos>noun (common) (futsuumeishi)</pos>
             <field>computing</field>
-            <s_inf xml:lang="pol">informatyka, ang: link state</s_inf>
+            <s_inf xml:lang="pol">ang: link state</s_inf>
             <gloss xml:lang="eng">link state</gloss>
             <gloss xml:lang="pol">stan łącza</gloss>
         </sense>
@@ -74485,7 +74491,7 @@
         <sense>
             <pos>noun (common) (futsuumeishi)</pos>
             <field>computing</field>
-            <s_inf xml:lang="pol">informatyka, ang: login shell</s_inf>
+            <s_inf xml:lang="pol">ang: login shell</s_inf>
             <gloss xml:lang="eng">login shell</gloss>
             <gloss xml:lang="pol">powłoka logowania</gloss>
         </sense>
@@ -75594,7 +75600,7 @@
         <sense>
             <pos>noun (common) (futsuumeishi)</pos>
             <field>computing</field>
-            <s_inf xml:lang="pol">informatyka, ang: wide area network</s_inf>
+            <s_inf xml:lang="pol">ang: wide area network</s_inf>
             <gloss xml:lang="eng">wide area network</gloss>
             <gloss xml:lang="eng">WAN</gloss>
             <gloss xml:lang="pol">sieć rozległa</gloss>
@@ -84758,6 +84764,7 @@
             <field>computing</field>
             <gloss xml:lang="eng">pel array</gloss>
             <gloss xml:lang="pol">tablica pikseli</gloss>
+            <gloss xml:lang="pol">macierz pikseli</gloss>
         </sense>
         <misc>
             <oldPolishJapaneseDictionary>
@@ -97445,7 +97452,7 @@
             <keb>共役直径対</keb>
         </k_ele>
         <r_ele>
-            <reb kana_type="HIRAGANA" romaji="kyouekichokkeitai">きょうえきちょっけいたい</reb>
+            <reb kana_type="HIRAGANA" romaji="kyoueki chokkeitai">きょうえきちょっけいたい</reb>
         </r_ele>
         <sense>
             <pos>noun (common) (futsuumeishi)</pos>
@@ -97456,7 +97463,7 @@
         </sense>
         <misc>
             <oldPolishJapaneseDictionary>
-                <entries id="101142" dictionaryEntryTypeList="WORD_NOUN" kanji="共役直径対" kana="きょうえきちょっけいたい" romaji="kyouekichokkeitai" uniqueKey="共役直径対/きょうえきちょっけいたい/1"/>
+                <entries id="101142" dictionaryEntryTypeList="WORD_NOUN" kanji="共役直径対" kana="きょうえきちょっけいたい" romaji="kyoueki chokkeitai" uniqueKey="共役直径対/きょうえきちょっけいたい/1"/>
                 <attributeList type="PRIORITY" value="255"/>
                 <groupsList>OTHER</groupsList>
             </oldPolishJapaneseDictionary>
@@ -101448,7 +101455,6 @@
         <sense>
             <pos>noun (common) (futsuumeishi)</pos>
             <field>computing</field>
-            <s_inf xml:lang="pol">informatyka</s_inf>
             <gloss xml:lang="eng">completeness check</gloss>
             <gloss xml:lang="pol">sprawdzenie kompletności</gloss>
         </sense>
@@ -104972,11 +104978,13 @@
         <sense>
             <pos>noun (common) (futsuumeishi)</pos>
             <field>computing</field>
-            <s_inf xml:lang="pol">informatyka</s_inf>
             <gloss xml:lang="eng">compatible machine</gloss>
             <gloss xml:lang="eng">clone (e.g. IBM PC)</gloss>
             <gloss xml:lang="eng">workalike</gloss>
+            <gloss xml:lang="pol">kompatybilny komputer</gloss>
             <gloss xml:lang="pol">kompatybilna maszyna</gloss>
+            <gloss xml:lang="pol">klon (np. IBM PC)</gloss>
+            <gloss xml:lang="pol">urządzenie o podobnej funkcjonalności</gloss>
         </sense>
         <misc>
             <oldPolishJapaneseDictionary>
@@ -110966,29 +110974,6 @@
         <misc>
             <oldPolishJapaneseDictionary>
                 <entries id="129271" dictionaryEntryTypeList="WORD_ADJECTIVE_NA" kanji="再帰的" kana="さいきてき" romaji="saikiteki" uniqueKey="再帰的/さいきてき/1"/>
-                <attributeList type="PRIORITY" value="255"/>
-                <groupsList>OTHER</groupsList>
-            </oldPolishJapaneseDictionary>
-        </misc>
-    </entry>
-    <entry>
-        <ent_seq>2357380</ent_seq>
-        <k_ele>
-            <keb>再帰的に呼ぶ</keb>
-        </k_ele>
-        <r_ele>
-            <reb kana_type="HIRAGANA" romaji="saikiteki ni yobu">さいきてきによぶ</reb>
-        </r_ele>
-        <sense>
-            <pos>expressions (phrases, clauses, etc.)</pos>
-            <pos>Godan verb with 'bu' ending</pos>
-            <field>computing</field>
-            <gloss xml:lang="eng">to call recursively</gloss>
-            <gloss xml:lang="pol">wywoływać rekurencyjnie</gloss>
-        </sense>
-        <misc>
-            <oldPolishJapaneseDictionary>
-                <entries id="248921" dictionaryEntryTypeList="WORD_VERB_U,WORD_EXPRESSION" kanji="再帰的に呼ぶ" kana="さいきてきによぶ" romaji="saikiteki ni yobu" uniqueKey="再帰的に呼ぶ/さいきてきによぶ/1"/>
                 <attributeList type="PRIORITY" value="255"/>
                 <groupsList>OTHER</groupsList>
             </oldPolishJapaneseDictionary>
@@ -122261,6 +122246,7 @@
             <gloss xml:lang="eng">passive threat</gloss>
             <gloss xml:lang="pol">pasywne zagrożenie</gloss>
             <gloss xml:lang="pol">bierne zagrożenie</gloss>
+            <gloss xml:lang="pol">zagrożenie bierne</gloss>
         </sense>
         <misc>
             <oldPolishJapaneseDictionary>
@@ -126946,19 +126932,18 @@
             <keb>消去可能記憶装置</keb>
         </k_ele>
         <r_ele>
-            <reb kana_type="HIRAGANA" romaji="shoukyoka noukiokusouchi">しょうきょかのうきおくそうち</reb>
+            <reb kana_type="HIRAGANA" romaji="shoukyoka noukioku souchi">しょうきょかのうきおくそうち</reb>
         </r_ele>
         <sense>
             <pos>noun (common) (futsuumeishi)</pos>
             <field>computing</field>
-            <s_inf xml:lang="pol">informatyka</s_inf>
             <gloss xml:lang="eng">erasable storage</gloss>
             <gloss xml:lang="pol">pamięć możliwa do skasowania</gloss>
             <gloss xml:lang="pol">wymazywalna pamięć</gloss>
         </sense>
         <misc>
             <oldPolishJapaneseDictionary>
-                <entries id="61896" dictionaryEntryTypeList="WORD_NOUN" kanji="消去可能記憶装置" kana="しょうきょかのうきおくそうち" romaji="shoukyoka noukiokusouchi" uniqueKey="消去可能記憶装置/しょうきょかのうきおくそうち/1"/>
+                <entries id="61896" dictionaryEntryTypeList="WORD_NOUN" kanji="消去可能記憶装置" kana="しょうきょかのうきおくそうち" romaji="shoukyoka noukioku souchi" uniqueKey="消去可能記憶装置/しょうきょかのうきおくそうち/1"/>
                 <attributeList type="PRIORITY" value="255"/>
                 <groupsList>OTHER</groupsList>
             </oldPolishJapaneseDictionary>
@@ -131313,6 +131298,7 @@
             <gloss xml:lang="eng">artificial environment</gloss>
             <gloss xml:lang="eng">man-made environment</gloss>
             <gloss xml:lang="pol">sztuczne środowisko</gloss>
+            <gloss xml:lang="pol">środowisko stworzone przez człowieka</gloss>
         </sense>
         <misc>
             <oldPolishJapaneseDictionary>
@@ -134551,11 +134537,12 @@
         </r_ele>
         <sense>
             <pos>noun (common) (futsuumeishi)</pos>
-            <field>computing</field>
-            <gloss xml:lang="eng">background image</gloss>
+            <xref type="see" seq="1381890" xk="静止画">静止画</xref>
             <gloss xml:lang="eng">static image</gloss>
-            <gloss xml:lang="pol">obrazek w tle</gloss>
+            <gloss xml:lang="eng">still picture</gloss>
+            <gloss xml:lang="eng">still frame</gloss>
             <gloss xml:lang="pol">statyczny obraz</gloss>
+            <gloss xml:lang="pol">nieruchomy obraz</gloss>
         </sense>
         <misc>
             <oldPolishJapaneseDictionary>
@@ -137723,7 +137710,6 @@
         <sense>
             <pos>noun (common) (futsuumeishi)</pos>
             <field>computing</field>
-            <s_inf xml:lang="pol">informatyka</s_inf>
             <gloss xml:lang="eng">transition diagram</gloss>
             <gloss xml:lang="pol">diagram przejść</gloss>
         </sense>
@@ -140688,7 +140674,6 @@
         <sense>
             <pos>noun (common) (futsuumeishi)</pos>
             <field>computing</field>
-            <s_inf xml:lang="pol">informatyka</s_inf>
             <gloss xml:lang="eng">sending entity</gloss>
             <gloss xml:lang="eng">sender</gloss>
             <gloss xml:lang="pol">podmiot wysyłający</gloss>
@@ -143391,7 +143376,6 @@
         <sense>
             <pos>noun (common) (futsuumeishi)</pos>
             <field>computing</field>
-            <s_inf xml:lang="pol">informatyka</s_inf>
             <gloss xml:lang="eng">waiting state</gloss>
             <gloss xml:lang="pol">stan oczekiwania</gloss>
         </sense>
@@ -156424,18 +156408,17 @@
             <keb>読み取り専用モード</keb>
         </k_ele>
         <r_ele>
-            <reb kana_type="HIRAGANA_KATAKANA" romaji="yomitori sen'you moodo">よみとりせんようモード</reb>
+            <reb kana_type="HIRAGANA_KATAKANA" romaji="yomi tori sen'you moodo">よみとりせんようモード</reb>
         </r_ele>
         <sense>
             <pos>noun (common) (futsuumeishi)</pos>
             <field>computing</field>
-            <s_inf xml:lang="pol">informatyka</s_inf>
             <gloss xml:lang="eng">read only mode</gloss>
             <gloss xml:lang="pol">tryb tylko do odczytu</gloss>
         </sense>
         <misc>
             <oldPolishJapaneseDictionary>
-                <entries id="40947" dictionaryEntryTypeList="WORD_NOUN" kanji="読み取り専用モード" kana="よみとりせんようモード" romaji="yomitori sen'you moodo" uniqueKey="読み取り専用モード/よみとりせんようモード/1"/>
+                <entries id="40947" dictionaryEntryTypeList="WORD_NOUN" kanji="読み取り専用モード" kana="よみとりせんようモード" romaji="yomi tori sen'you moodo" uniqueKey="読み取り専用モード/よみとりせんようモード/1"/>
                 <attributeList type="PRIORITY" value="255"/>
                 <groupsList>OTHER</groupsList>
             </oldPolishJapaneseDictionary>
@@ -170576,7 +170559,7 @@
         <sense>
             <pos>noun (common) (futsuumeishi)</pos>
             <field>computing</field>
-            <s_inf xml:lang="pol">informatyka, baza danych istniejąca fizycznie na dwóch lub większej liczbie komputerów, traktowana jednak jak jedna logiczna całość, dzięki czemu zmiany w zawartości bazy w jednym komputerze są uwzględniane również w innych maszynach</s_inf>
+            <s_inf xml:lang="pol">baza danych istniejąca fizycznie na dwóch lub większej liczbie komputerów, traktowana jednak jak jedna logiczna całość, dzięki czemu zmiany w zawartości bazy w jednym komputerze są uwzględniane również w innych maszynach</s_inf>
             <gloss xml:lang="eng">distributed database</gloss>
             <gloss xml:lang="pol">rozproszona baza danych</gloss>
         </sense>
@@ -173180,7 +173163,6 @@
         <sense>
             <pos>noun (common) (futsuumeishi)</pos>
             <field>computing</field>
-            <s_inf xml:lang="pol">informatyka</s_inf>
             <gloss xml:lang="eng">grammar error</gloss>
             <gloss xml:lang="eng">syntax error</gloss>
             <gloss xml:lang="pol">błąd gramatyczny</gloss>
@@ -177189,7 +177171,7 @@
         <sense>
             <pos>noun (common) (futsuumeishi)</pos>
             <field>computing</field>
-            <s_inf xml:lang="pol">liczby ułożone tak, że suma każdej kolumny i rzędu jest równa tej samej liczbie, macierz</s_inf>
+            <s_inf xml:lang="pol">macierz, liczby ułożone tak, że suma każdej kolumny i rzędu jest równa tej samej liczbie</s_inf>
             <gloss xml:lang="eng">magic square (matrix)</gloss>
             <gloss xml:lang="pol">kwadrat magiczny</gloss>
         </sense>
@@ -185198,7 +185180,6 @@
             <pos>noun (common) (futsuumeishi)</pos>
             <field>computing</field>
             <misc>rare term</misc>
-            <s_inf xml:lang="pol">elektronika</s_inf>
             <gloss xml:lang="eng">(inclusive) OR gate</gloss>
             <gloss xml:lang="eng">(inclusive) OR element</gloss>
             <gloss xml:lang="pol">bramka OR</gloss>
@@ -186866,9 +186847,11 @@
         </r_ele>
         <sense>
             <pos>noun (common) (futsuumeishi)</pos>
+            <s_inf xml:lang="pol">ang: vertical take off and landing</s_inf>
             <gloss xml:lang="eng">vertical take off and landing</gloss>
             <gloss xml:lang="eng">VTOL</gloss>
             <gloss xml:lang="pol">pionowy start i lądowanie</gloss>
+            <gloss xml:lang="pol">VTOL</gloss>
         </sense>
         <misc>
             <oldPolishJapaneseDictionary>
@@ -189970,7 +189953,8 @@
             <s_inf xml:lang="pol">ang: hi-fi video</s_inf>
             <gloss xml:lang="eng">hi-fi videocassette recorder</gloss>
             <gloss xml:lang="eng">hi-fi VCR</gloss>
-            <gloss xml:lang="pol">wideo hi-fi</gloss>
+            <gloss xml:lang="pol">magnetowid hi-fi</gloss>
+            <gloss xml:lang="pol">hi-fi VCR</gloss>
         </sense>
         <misc>
             <oldPolishJapaneseDictionary>
@@ -190350,26 +190334,6 @@
         <misc>
             <oldPolishJapaneseDictionary>
                 <entries id="143009" dictionaryEntryTypeList="WORD_NOUN" kanji="本曲" kana="ほんきょく" romaji="honkyoku" uniqueKey="本曲/ほんきょく/1"/>
-                <attributeList type="PRIORITY" value="255"/>
-                <groupsList>OTHER</groupsList>
-            </oldPolishJapaneseDictionary>
-        </misc>
-    </entry>
-    <entry>
-        <ent_seq>2395610</ent_seq>
-        <r_ele>
-            <reb kana_type="HIRAGANA" romaji="kitsupu">きつぷ</reb>
-            <re_inf>word containing irregular kana usage</re_inf>
-        </r_ele>
-        <sense>
-            <pos>noun (common) (futsuumeishi)</pos>
-            <xref type="see" seq="1385170" xk="切符">切符</xref>
-            <gloss xml:lang="eng">ticket</gloss>
-            <gloss xml:lang="pol">bilet</gloss>
-        </sense>
-        <misc>
-            <oldPolishJapaneseDictionary>
-                <entries id="118912" dictionaryEntryTypeList="WORD_NOUN" kana="きつぷ" romaji="kitsupu" uniqueKey="-/きつぷ/1"/>
                 <attributeList type="PRIORITY" value="255"/>
                 <groupsList>OTHER</groupsList>
             </oldPolishJapaneseDictionary>
@@ -193078,6 +193042,7 @@
             <gloss xml:lang="eng">quasi-stellar object</gloss>
             <gloss xml:lang="eng">QSO</gloss>
             <gloss xml:lang="eng">quasar</gloss>
+            <gloss xml:lang="pol">obiekt quasi-gwiazdowy</gloss>
             <gloss xml:lang="pol">kwazar</gloss>
         </sense>
         <misc>
@@ -193143,6 +193108,8 @@
             <gloss xml:lang="eng">former president (of a company)</gloss>
             <gloss xml:lang="eng">former CEO</gloss>
             <gloss xml:lang="pol">były prezes firmy</gloss>
+            <gloss xml:lang="pol">były dyrektor generalny</gloss>
+            <gloss xml:lang="pol">były CEO</gloss>
         </sense>
         <misc>
             <oldPolishJapaneseDictionary>
@@ -194553,7 +194520,7 @@
         </r_ele>
         <sense>
             <pos>noun (common) (futsuumeishi)</pos>
-            <s_inf xml:lang="pol">zwykle w nazwach filmów, firm i etc, ang: brother</s_inf>
+            <s_inf xml:lang="pol">ang: brother</s_inf>
             <gloss xml:lang="eng">brother</gloss>
             <gloss xml:lang="pol">brat</gloss>
         </sense>
@@ -199324,7 +199291,8 @@
             <s_inf xml:lang="pol">ang: soft-cover</s_inf>
             <gloss xml:lang="eng">softcover (book)</gloss>
             <gloss xml:lang="eng">paperback</gloss>
-            <gloss xml:lang="pol">miękka okładka książki</gloss>
+            <gloss xml:lang="pol">miękka oprawa (książka)</gloss>
+            <gloss xml:lang="pol">książka w miękkiej oprawie</gloss>
         </sense>
         <misc>
             <oldPolishJapaneseDictionary>
@@ -199571,6 +199539,14 @@
             <gloss xml:lang="pol">linia przepływu</gloss>
             <gloss xml:lang="pol">linia opływowa</gloss>
             <gloss xml:lang="pol">linie reprezentujące przepływ płynu</gloss>
+        </sense>
+        <sense>
+            <pos>noun (common) (futsuumeishi)</pos>
+            <field>manga</field>
+            <gloss xml:lang="eng">speed lines</gloss>
+            <gloss xml:lang="eng">motion lines</gloss>
+            <gloss xml:lang="pol">linie prędkości</gloss>
+            <gloss xml:lang="pol">linie ruchu</gloss>
         </sense>
         <misc>
             <oldPolishJapaneseDictionary>
@@ -200081,7 +200057,7 @@
             <keb>草付</keb>
         </k_ele>
         <r_ele>
-            <reb kana_type="HIRAGANA" romaji="kusatsuki">くさつき</reb>
+            <reb kana_type="HIRAGANA" romaji="kusa tsuki">くさつき</reb>
         </r_ele>
         <sense>
             <pos>noun (common) (futsuumeishi)</pos>
@@ -200091,8 +200067,8 @@
         </sense>
         <misc>
             <oldPolishJapaneseDictionary>
-                <entries id="56690" dictionaryEntryTypeList="WORD_NOUN" kanji="草付き" kana="くさつき" romaji="kusatsuki" uniqueKey="草付き/くさつき/1"/>
-                <entries id="56704" dictionaryEntryTypeList="WORD_NOUN" kanji="草付" kana="くさつき" romaji="kusatsuki" uniqueKey="草付/くさつき/1"/>
+                <entries id="56690" dictionaryEntryTypeList="WORD_NOUN" kanji="草付き" kana="くさつき" romaji="kusa tsuki" uniqueKey="草付き/くさつき/1"/>
+                <entries id="56704" dictionaryEntryTypeList="WORD_NOUN" kanji="草付" kana="くさつき" romaji="kusa tsuki" uniqueKey="草付/くさつき/1"/>
                 <attributeList type="PRIORITY" value="255"/>
                 <groupsList>OTHER</groupsList>
             </oldPolishJapaneseDictionary>
