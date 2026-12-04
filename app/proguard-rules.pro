@@ -22,14 +22,10 @@
 
 # -keep class ** { *; }
 
-#-keep class android.** { *; }
-#-keep class androidx.** { *; }
-#-keep class pl.** { *; }
+-keep class pl.** { *; }
 
 -keep class pl.idedyk.japanese.dictionary.api.** { *; }
 -keep class pl.idedyk.japanese.dictionary2.** { *; }
-
-#-keep class org.apache.lucene.** { *; }
 
 -keep class org.apache.lucene.analysis.util.CharFilterFactory { *; }
 -keep class org.apache.lucene.analysis.util.TokenFilterFactory { *; }
@@ -38,71 +34,9 @@
 -keep class org.apache.lucene.codecs.DocValuesFormat { *; }
 -keep class org.apache.lucene.codecs.PostingsFormat { *; }
 
-#-keep class org.apache.lucene.analysis.* { *; }
-#-keep class org.apache.lucene.analysis.charfilter.* { *; }
-#-keep class org.apache.lucene.analysis.commongrams.* { *; }
-#-keep class org.apache.lucene.analysis.compound.* { *; }
-#-keep class org.apache.lucene.analysis.compound.hyphenation.* { *; }
-#-keep class org.apache.lucene.analysis.core.* { *; }
-#-keep class org.apache.lucene.analysis.miscellaneous.* { *; }
-#-keep class org.apache.lucene.analysis.ngram.* { *; }
-#-keep class org.apache.lucene.analysis.path.* { *; }
-#-keep class org.apache.lucene.analysis.pattern.* { *; }
-#-keep class org.apache.lucene.analysis.payloads.* { *; }
-#-keep class org.apache.lucene.analysis.position.* { *; }
-#-keep class org.apache.lucene.analysis.query.* { *; }
-#-keep class org.apache.lucene.analysis.reverse.* { *; }
-#-keep class org.apache.lucene.analysis.shingle.* { *; }
-#-keep class org.apache.lucene.analysis.sinks.* { *; }
-#-keep class org.apache.lucene.analysis.snowball.* { *; }
-#-keep class org.apache.lucene.analysis.standard.* { *; }
-#-keep class org.apache.lucene.analysis.standard.std31.* { *; }
-#-keep class org.apache.lucene.analysis.standard.std34.* { *; }
-#-keep class org.apache.lucene.analysis.standard.std36.* { *; }
-#-keep class org.apache.lucene.analysis.standard.std40.* { *; }
-#-keep class org.apache.lucene.analysis.synonym.* { *; }
-#-keep class org.apache.lucene.analysis.tokenattributes.* { *; }
-#-keep class org.apache.lucene.analysis.util.* { *; }
-#
-#-keep class org.apache.lucene.codecs.* { *; }
-#-keep class org.apache.lucene.codecs.compressing.* { *; }
-#-keep class org.apache.lucene.codecs.perfield.* { *; }
-#
-#-keep class org.apache.lucene.collation.* { *; }
-#-keep class org.apache.lucene.collation.tokenattributes.* { *; }
-#
-#-keep class org.apache.lucene.document.* { *; }
-#
-#-keep class org.apache.lucene.index.* { *; }
-#
-#-keep class org.apache.lucene.search.* { *; }
-#-keep class org.apache.lucene.search.payloads.* { *; }
-#-keep class org.apache.lucene.search.similarities.* { *; }
-#-keep class org.apache.lucene.search.spans.* { *; }
-#-keep class org.apache.lucene.search.spell.* { *; }
-#-keep class org.apache.lucene.search.suggest.* { *; }
-#-keep class org.apache.lucene.search.suggest.analyzing.* { *; }
-#-keep class org.apache.lucene.search.suggest.fst.* { *; }
-#-keep class org.apache.lucene.search.suggest.jaspell.* { *; }
-#-keep class org.apache.lucene.search.suggest.tst.* { *; }
-#
-#-keep class org.apache.lucene.store.* { *; }
-#
-#-keep class org.apache.lucene.util.* { *; }
-#-keep class org.apache.lucene.util.automaton.* { *; }
-#-keep class org.apache.lucene.util.fst.* { *; }
-#-keep class org.apache.lucene.util.mutable.* { *; }
-#-keep class org.apache.lucene.util.packed.* { *; }
-
-
-###########
-
-# -keep class org.apache.lucene.** { *; }
 -keep class org.apache.lucene.util.** { *; }
 -keep class * implements org.apache.lucene.util.* { *; }
 -keep class org.apache.lucene.util.SPIClassIterator { *; }
-# -keep class org.apache.lucene.analysis.** { *; }
-# -keep class org.apache.lucene.codecs.** { *; }
 -keep class org.apache.lucene.analysis.ar.ArabicLetterTokenizerFactory { *; }
 -keep class org.apache.lucene.analysis.ar.ArabicNormalizationFilterFactory { *; }
 -keep class org.apache.lucene.analysis.ar.ArabicStemFilterFactory { *; }
@@ -218,7 +152,6 @@
 -keep class org.apache.lucene.codecs.lucene45.Lucene45DocValuesFormat { *; }
 -keep class org.apache.lucene.codecs.lucene46.Lucene46Codec { *; }
 -keep class org.apache.lucene.collation.CollationKeyFilterFactory { *; }
-
 
 -dontwarn jakarta.xml.bind.JAXBContext
 -dontwarn jakarta.xml.bind.Unmarshaller
